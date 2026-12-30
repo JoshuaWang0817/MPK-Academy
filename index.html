@@ -4,6 +4,27 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f8fafc">
 <title>MPK Academy | Chemistry Practice</title>
+<script id="mpk-url-cleaning">
+/* Clean only the unwanted referral parameter before the application starts. */
+(() => {
+  try {
+    const url = new URL(window.location.href);
+    if (url.protocol !== "https:" && url.protocol !== "http:") return;
+
+    const pairs = url.search.slice(1).split("&");
+    const kept = pairs.filter(pair =>
+      new URLSearchParams("?" + pair).get("utm_source") !== "chatgpt.com"
+    );
+    if (kept.length === pairs.length) return;
+
+    const query = kept.some(Boolean) ? "?" + kept.join("&") : "";
+    // Same origin and path; preserve the original hash route and history state.
+    window.history.replaceState(window.history.state, "", url.pathname + query + url.hash);
+  } catch (_) {
+    // URL cleanup is best-effort and must never prevent the app from loading.
+  }
+})();
+</script>
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="stylesheet" href="styles/main.css">
 </head>
