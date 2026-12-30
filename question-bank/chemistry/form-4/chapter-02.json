@@ -1,0 +1,3796 @@
+{
+  "schemaVersion": 1,
+  "subject": "Chemistry",
+  "level": "Form 4",
+  "chapter": 2,
+  "title": "Matter and the Atomic Structure",
+  "sourceCredit": "Teacher-supplied compilation (Tutors In Action Malaysia); original image crops and source labels retained as provided.",
+  "sections": [
+    {
+      "title": "2.1 Basic Concepts of Matter",
+      "topics": [
+        {
+          "id": "matter",
+          "name": "Matter, elements and compounds"
+        },
+        {
+          "id": "particles",
+          "name": "Atoms, molecules and ions"
+        },
+        {
+          "id": "states",
+          "name": "States of matter"
+        },
+        {
+          "id": "changes",
+          "name": "Changes of state"
+        },
+        {
+          "id": "diffusion",
+          "name": "Diffusion and kinetic theory"
+        },
+        {
+          "id": "heating",
+          "name": "Heating curves"
+        },
+        {
+          "id": "cooling",
+          "name": "Cooling curves"
+        }
+      ]
+    },
+    {
+      "title": "2.2 The Development of the Atomic Model",
+      "topics": [
+        {
+          "id": "subatomic",
+          "name": "Subatomic particles"
+        },
+        {
+          "id": "model",
+          "name": "Development of atomic models"
+        }
+      ]
+    },
+    {
+      "title": "2.3 Atomic Structure",
+      "topics": [
+        {
+          "id": "numbers",
+          "name": "Proton number, nucleon number and atomic symbols"
+        },
+        {
+          "id": "electrons",
+          "name": "Electron arrangement and valence electrons"
+        },
+        {
+          "id": "ions",
+          "name": "Formation of ions and particle counts"
+        }
+      ]
+    },
+    {
+      "title": "2.4 Isotopes and Its Uses",
+      "topics": [
+        {
+          "id": "isotopes",
+          "name": "Identifying isotopes"
+        },
+        {
+          "id": "relative",
+          "name": "Relative atomic mass and abundance"
+        },
+        {
+          "id": "uses",
+          "name": "Uses of isotopes"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "CHE-F4-C02-Q0008",
+      "topic": "matter",
+      "topicName": "Matter, elements and compounds",
+      "stem": "Which of the following is an example of matter?",
+      "options": [
+        "Heat",
+        "Air",
+        "Light"
+      ],
+      "correct": 1,
+      "source": "Johor (Pasir Gudang) 2023 P1 Q2",
+      "sourcePage": 7,
+      "explanation": {
+        "en": "Air contains particles, has mass and occupies space. Heat is energy transfer; light is electromagnetic energy, not matter.",
+        "zh": "空气由粒子组成，有质量并占据空间。热是能量传递，光是电磁能，都不是物质。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0013",
+      "topic": "matter",
+      "topicName": "Matter, elements and compounds",
+      "stem": "Which of the following is an element?",
+      "options": [
+        "Ammonia",
+        "Methane",
+        "Naphthalene",
+        "Oxygen"
+      ],
+      "correct": 3,
+      "source": "Johor (Muar) 2023 P1 Q7",
+      "sourcePage": 10,
+      "explanation": {
+        "en": "Oxygen contains only oxygen atoms. Ammonia (NH₃), methane (CH₄) and naphthalene (C₁₀H₈) contain different elements chemically combined.",
+        "zh": "氧气只由氧原子组成。氨、甲烷和萘都由不同元素化学结合而成，属于化合物。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0016",
+      "topic": "matter",
+      "topicName": "Matter, elements and compounds",
+      "stem": "Which substance is an element?",
+      "options": [
+        "Air",
+        "Steam",
+        "Carbon",
+        "Naphthalene"
+      ],
+      "correct": 2,
+      "source": "Johor Kota Tinggi (Set 1) 2023 P1 Q2",
+      "sourcePage": 11,
+      "explanation": {
+        "en": "Carbon contains one type of atom. Air is a mixture; steam is H₂O; naphthalene is C₁₀H₈.",
+        "zh": "碳只含一种原子。空气是混合物；水蒸气是 H₂O；萘是 C₁₀H₈。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0025",
+      "topic": "matter",
+      "topicName": "Matter, elements and compounds",
+      "stem": "Which of the following is an element?",
+      "options": [
+        "Ammonia",
+        "Naphthalene",
+        "Butanol",
+        "Oxygen"
+      ],
+      "correct": 3,
+      "source": "Kelantan 2023 P1 Q1",
+      "sourcePage": 17,
+      "explanation": {
+        "en": "Oxygen contains one element. Ammonia, naphthalene and butanol are compounds containing more than one element.",
+        "zh": "氧气只含一种元素。氨、萘及丁醇由不同元素组成，是化合物。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0034",
+      "topic": "matter",
+      "topicName": "Matter, elements and compounds",
+      "stem": "Which substance is an element?",
+      "options": [
+        "Water",
+        "Carbon",
+        "Ammonia",
+        "Air"
+      ],
+      "correct": 1,
+      "source": "Negeri Sembilan 2023 P1 Q2",
+      "sourcePage": 25,
+      "explanation": {
+        "en": "Carbon consists of carbon atoms only. Water and ammonia are compounds; air is a mixture.",
+        "zh": "碳只由碳原子组成。水与氨是化合物，空气是混合物。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0083",
+      "topic": "matter",
+      "topicName": "Matter, elements and compounds",
+      "stem": "Which of the following is an example of matter?",
+      "options": [
+        "Heat",
+        "Light",
+        "Water",
+        "Fire"
+      ],
+      "correct": 2,
+      "source": "Pahang (Jerantut) 2022 P1 Q1",
+      "sourcePage": 59,
+      "explanation": {
+        "en": "Water has mass and occupies space. Heat and light are energy; fire is a combustion phenomenon (although its hot gases contain matter).",
+        "zh": "水有质量并占据空间。热与光属于能量；火是燃烧现象（其中热气体本身含物质）。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0088",
+      "topic": "matter",
+      "topicName": "Matter, elements and compounds",
+      "stem": "Which substance is a compound?",
+      "options": [
+        "Water",
+        "Gold",
+        "Air",
+        "Carbon"
+      ],
+      "correct": 0,
+      "source": "Pahang (MPSM) 2022 P1 Q2",
+      "sourcePage": 63,
+      "explanation": {
+        "en": "Water (H₂O) contains hydrogen and oxygen chemically combined. Gold and carbon are elements; air is a mixture.",
+        "zh": "水（H₂O）由氢与氧化学结合组成。金、碳是元素，空气是混合物。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0098",
+      "topic": "matter",
+      "topicName": "Matter, elements and compounds",
+      "stem": "Which of the following substances is made up of one type of atom only?",
+      "options": [
+        "Air",
+        "Iron",
+        "Naphthalene",
+        "Water"
+      ],
+      "correct": 1,
+      "source": "Perlis 2022 P1 Q17",
+      "sourcePage": 70,
+      "explanation": {
+        "en": "Iron contains only Fe atoms. Air is a mixture; naphthalene and water are compounds with two different elements.",
+        "zh": "铁只含 Fe 原子。空气是混合物，萘及水由两种不同元素组成。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0148",
+      "topic": "matter",
+      "topicName": "Matter, elements and compounds",
+      "stem": "Which of the following substances is an element?",
+      "options": [
+        "Water",
+        "Neon",
+        "Ethanol",
+        "Naphthalene"
+      ],
+      "correct": 1,
+      "source": "SBP 2021 P1 Q3",
+      "sourcePage": 110,
+      "explanation": {
+        "en": "Neon contains only Ne atoms. Water, ethanol and naphthalene are compounds.",
+        "zh": "氖只由 Ne 原子组成。水、乙醇与萘都是化合物。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0188",
+      "topic": "matter",
+      "topicName": "Matter, elements and compounds",
+      "stem": "Which substance is a compound?",
+      "options": [
+        "Carbon",
+        "Gold",
+        "Silver",
+        "Water"
+      ],
+      "correct": 3,
+      "source": "Kelantan 2020 P1 Q1",
+      "sourcePage": 138,
+      "explanation": {
+        "en": "Water is H₂O, a compound of hydrogen and oxygen. Carbon, gold and silver are elements.",
+        "zh": "水是 H₂O，由氢与氧组成。碳、金和银均为元素。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0201",
+      "topic": "matter",
+      "topicName": "Matter, elements and compounds",
+      "stem": "Which of the following is not matter?",
+      "options": [
+        "Iron nails",
+        "Charcoal",
+        "Cooking salt",
+        "Rainbow"
+      ],
+      "correct": 3,
+      "source": "Pahang 2020 P1 Q9",
+      "sourcePage": 147,
+      "explanation": {
+        "en": "A rainbow is an optical phenomenon caused by light. Iron nails, charcoal and cooking salt have mass and occupy space.",
+        "zh": "彩虹是由光产生的光学现象。铁钉、木炭与食盐有质量并占据空间。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0245",
+      "topic": "matter",
+      "topicName": "Matter, elements and compounds",
+      "stem": "Which substance is a compound?",
+      "options": [
+        "Sodium",
+        "Magnesium",
+        "Carbon",
+        "Naphthalene"
+      ],
+      "correct": 3,
+      "source": "Pahang (Set 1) 2019 P1 Q1",
+      "sourcePage": 177,
+      "explanation": {
+        "en": "Naphthalene (C₁₀H₈) contains carbon and hydrogen chemically combined. Sodium, magnesium and carbon are elements.",
+        "zh": "萘（C₁₀H₈）由碳与氢化学结合形成。钠、镁与碳均为元素。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0018",
+      "topic": "particles",
+      "topicName": "Atoms, molecules and ions",
+      "stem": "Which substance consists of ions?",
+      "options": [
+        "Carbon dioxide",
+        "Sulphur dioxide",
+        "Calcium chloride",
+        "Hydrogen chloride"
+      ],
+      "correct": 2,
+      "source": "Johor Kota Tinggi (Set 2) 2023 P1 Q2",
+      "sourcePage": 12,
+      "explanation": {
+        "en": "Calcium chloride consists of Ca²⁺ and Cl⁻ ions. Carbon dioxide, sulphur dioxide and pure hydrogen chloride consist of molecules (HCl ionises in water).",
+        "zh": "氯化钙由 Ca²⁺ 与 Cl⁻ 离子组成。二氧化碳、二氧化硫及纯氯化氢由分子组成（HCl 在水中会电离）。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0029",
+      "topic": "particles",
+      "topicName": "Atoms, molecules and ions",
+      "stem": "Which element exists as a molecule at room temperature?",
+      "options": [
+        "Water",
+        "Carbon",
+        "Oxygen gas",
+        "Sodium chloride"
+      ],
+      "correct": 2,
+      "source": "Kedah 2023 P1 Q1",
+      "sourcePage": 20,
+      "explanation": {
+        "en": "Oxygen is an element made of O₂ molecules. Water is a compound; carbon is represented as atoms; sodium chloride consists of ions.",
+        "zh": "氧气是由 O₂ 分子组成的元素。水是化合物；碳以原子构成；氯化钠由离子组成。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0038",
+      "topic": "particles",
+      "topicName": "Atoms, molecules and ions",
+      "stem": "Which substance exists as molecules?",
+      "options": [
+        "Helium",
+        "Carbon",
+        "Oxygen",
+        "Platinum"
+      ],
+      "correct": 2,
+      "source": "Pahang 2023 P1 Q2",
+      "sourcePage": 28,
+      "explanation": {
+        "en": "Oxygen exists as O₂ molecules. Helium is monatomic; carbon and platinum are represented by atoms in this syllabus.",
+        "zh": "氧以 O₂ 分子存在。氦为单原子气体；本课纲中碳及铂以原子表示。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0046",
+      "topic": "particles",
+      "topicName": "Atoms, molecules and ions",
+      "stem": "Which substance exists as molecules at room conditions?",
+      "options": [
+        "Iodine",
+        "Helium",
+        "Carbon",
+        "Calcium"
+      ],
+      "correct": 0,
+      "source": "SBP 2023 P1 Q1",
+      "sourcePage": 35,
+      "explanation": {
+        "en": "Iodine exists as I₂ molecules. Helium is monatomic; carbon and calcium are represented by atoms.",
+        "zh": "碘以 I₂ 分子存在。氦是单原子气体；碳及钙由原子构成。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0073",
+      "topic": "particles",
+      "topicName": "Atoms, molecules and ions",
+      "stem": "Which substance exists as atoms?",
+      "options": [
+        "Magnesium",
+        "Nitrogen gas",
+        "Naphthalene",
+        "Lead(II) bromide"
+      ],
+      "correct": 0,
+      "source": "Perak Set 2 2022 P1 Q1",
+      "sourcePage": 53,
+      "explanation": {
+        "en": "Magnesium is a metal made of atoms. Nitrogen is N₂; naphthalene is molecular; lead(II) bromide consists of ions.",
+        "zh": "镁是由原子组成的金属。氮气为 N₂；萘由分子组成；溴化铅(II) 由离子组成。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0087",
+      "topic": "particles",
+      "topicName": "Atoms, molecules and ions",
+      "stem": "Which of the following combinations is correctly matched? (Atom; ion; molecule)",
+      "options": [
+        "Ammonia; sodium chloride; carbon",
+        "Magnesium; mercury; carbon dioxide",
+        "Sodium; lithium oxide; bromine",
+        "Copper(II) sulphate; sulphur dioxide; hydrogen"
+      ],
+      "correct": 2,
+      "source": "Pahang (Jerantut) 2022 P1 Q5",
+      "sourcePage": 63,
+      "explanation": {
+        "en": "Sodium is atomic, lithium oxide ionic, and bromine molecular (Br₂). A: ammonia is molecular. B: mercury is atomic, not ionic. D: copper sulphate is ionic and sulphur dioxide molecular.",
+        "zh": "钠由原子组成，氧化锂由离子组成，溴以 Br₂ 分子存在。A 氨是分子；B 汞由原子组成；D 硫酸铜是离子化合物，二氧化硫由分子组成。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0102",
+      "topic": "particles",
+      "topicName": "Atoms, molecules and ions",
+      "stem": "What is the type of particle of neon?",
+      "options": [
+        "Ion",
+        "Atom",
+        "Molecule"
+      ],
+      "correct": 1,
+      "source": "SBP 2022 P1 Q1",
+      "sourcePage": 74,
+      "explanation": {
+        "en": "Neon is a noble gas consisting of individual neutral atoms, not ions or molecules.",
+        "zh": "氖是稀有气体，由独立的中性原子组成，不是离子或分子。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0144",
+      "topic": "particles",
+      "topicName": "Atoms, molecules and ions",
+      "stem": "Which substance is made up of ions?",
+      "options": [
+        "Water",
+        "Argon",
+        "Oxygen gas",
+        "Sodium chloride"
+      ],
+      "correct": 3,
+      "source": "MRSM 2021 P1 Q1",
+      "sourcePage": 107,
+      "explanation": {
+        "en": "Sodium chloride is made of Na⁺ and Cl⁻ ions. Water and oxygen consist of molecules; argon consists of atoms.",
+        "zh": "氯化钠由 Na⁺ 和 Cl⁻ 组成。水和氧气由分子组成；氩由原子组成。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0180",
+      "topic": "particles",
+      "topicName": "Atoms, molecules and ions",
+      "stem": "Which substance consists of atoms?",
+      "options": [
+        "Glucose",
+        "Helium",
+        "Ammonia",
+        "Copper(II) sulphate"
+      ],
+      "correct": 1,
+      "source": "Selangor (Set 1) 2020 P1 Q10",
+      "sourcePage": 130,
+      "explanation": {
+        "en": "Helium is monatomic. Glucose and ammonia are molecular compounds; copper(II) sulphate is ionic.",
+        "zh": "氦由独立原子组成。葡萄糖与氨是分子化合物；硫酸铜是离子化合物。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0184",
+      "topic": "particles",
+      "topicName": "Atoms, molecules and ions",
+      "stem": "Which substance is made up of ions?",
+      "options": [
+        "Zinc",
+        "Ammonium chloride",
+        "Naphthalene",
+        "Oxygen gas"
+      ],
+      "correct": 1,
+      "source": "Terengganu 2020 P1 Q1",
+      "sourcePage": 134,
+      "explanation": {
+        "en": "Ammonium chloride consists of NH₄⁺ and Cl⁻ ions. Zinc is atomic; naphthalene and oxygen are molecular.",
+        "zh": "氯化铵由 NH₄⁺ 及 Cl⁻ 离子构成。锌由原子构成；萘与氧气由分子构成。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0190",
+      "topic": "particles",
+      "topicName": "Atoms, molecules and ions",
+      "stem": "Which of the following shows the correct type of particle for each substance? (Atom; molecule; ion)",
+      "options": [
+        "Sodium chloride; copper; ethane",
+        "Ethane; copper; sodium chloride",
+        "Copper; ethane; sodium chloride",
+        "Copper; sodium chloride; ethane"
+      ],
+      "correct": 2,
+      "source": "Kelantan 2020 P1 Q32",
+      "sourcePage": 139,
+      "explanation": {
+        "en": "Copper is atomic, ethane (C₂H₆) molecular and sodium chloride ionic. Other choices place one or more substances in the wrong category.",
+        "zh": "铜由原子组成，乙烷（C₂H₆）由分子组成，氯化钠由离子组成。其余选项至少有一项分类错误。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0195",
+      "topic": "particles",
+      "topicName": "Atoms, molecules and ions",
+      "stem": "Which of the following is a molecule?",
+      "options": [
+        "Neon",
+        "Ammonia",
+        "Sodium chloride",
+        "Potassium hexacyanoferrate(III)"
+      ],
+      "correct": 1,
+      "source": "Melaka 2020 P1 Q2",
+      "sourcePage": 141,
+      "explanation": {
+        "en": "Ammonia is NH₃, a discrete molecule. Neon is atomic; sodium chloride and potassium hexacyanoferrate(III) are ionic salts.",
+        "zh": "氨是 NH₃ 分子。氖由原子组成；氯化钠及六氰合铁(III)酸钾是离子盐。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0202",
+      "topic": "particles",
+      "topicName": "Atoms, molecules and ions",
+      "stem": "Which pair is correctly matched?",
+      "options": [
+        "Methanol — atom",
+        "Helium — molecule",
+        "Copper(II) sulphate — ion",
+        "Iron(II) bromide — molecule"
+      ],
+      "correct": 2,
+      "source": "Pahang 2020 P1 Q20",
+      "sourcePage": 148,
+      "explanation": {
+        "en": "Copper(II) sulphate consists of Cu²⁺ and SO₄²⁻ ions. Methanol is molecular, helium atomic, and iron(II) bromide ionic.",
+        "zh": "硫酸铜由 Cu²⁺ 和 SO₄²⁻ 离子组成。甲醇是分子；氦由原子组成；溴化亚铁为离子化合物。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0206",
+      "topic": "particles",
+      "topicName": "Atoms, molecules and ions",
+      "stem": "Which substance consists of atoms?",
+      "options": [
+        "Water",
+        "Oxygen",
+        "Helium",
+        "Naphthalene"
+      ],
+      "correct": 2,
+      "source": "Pulau Pinang MPSM 2020 P1 Q21",
+      "sourcePage": 151,
+      "explanation": {
+        "en": "Helium consists of individual atoms. Water (H₂O), oxygen (O₂) and naphthalene (C₁₀H₈) consist of molecules.",
+        "zh": "氦由独立原子形成。水、氧气及萘由分子形成。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0209",
+      "topic": "particles",
+      "topicName": "Atoms, molecules and ions",
+      "stem": "Which shows the correct type of particles for each substance? (Atom; molecule; ion)",
+      "options": [
+        "Water; magnesium; sodium chloride",
+        "Magnesium; carbon dioxide; sodium chloride",
+        "Sodium chloride; carbon dioxide; magnesium",
+        "Magnesium; sodium chloride; carbon dioxide"
+      ],
+      "correct": 1,
+      "source": "Pulau Pinang (Set 2) 2020 P1 Q2",
+      "sourcePage": 154,
+      "explanation": {
+        "en": "Magnesium is atomic, carbon dioxide is molecular (CO₂), and sodium chloride is ionic. All other combinations misclassify at least one substance.",
+        "zh": "镁由原子组成，二氧化碳由 CO₂ 分子组成，氯化钠由离子组成。其他选项都有错误分类。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0231",
+      "topic": "particles",
+      "topicName": "Atoms, molecules and ions",
+      "stem": "Which substance is a molecule at room temperature?",
+      "options": [
+        "Argon",
+        "Carbon",
+        "Chlorine",
+        "Potassium chloride"
+      ],
+      "correct": 2,
+      "source": "Selangor (Set 2) 2019 P1 Q20",
+      "sourcePage": 167,
+      "explanation": {
+        "en": "Chlorine is Cl₂. Argon is monatomic, carbon is represented as atoms and potassium chloride is ionic.",
+        "zh": "氯气是 Cl₂ 分子。氩是单原子气体，碳以原子表示，氯化钾是离子化合物。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0233",
+      "topic": "particles",
+      "topicName": "Atoms, molecules and ions",
+      "stem": "Which substance consists of molecules?",
+      "options": [
+        "Helium gas",
+        "Chlorine gas",
+        "Sodium carbonate",
+        "Copper(II) oxide"
+      ],
+      "correct": 1,
+      "source": "Terengganu 2019 P1 Q1",
+      "sourcePage": 169,
+      "explanation": {
+        "en": "Chlorine consists of Cl₂ molecules. Helium is atomic; sodium carbonate and copper(II) oxide are ionic.",
+        "zh": "氯气由 Cl₂ 分子组成。氦由原子组成；碳酸钠与氧化铜属于离子化合物。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0267",
+      "topic": "particles",
+      "topicName": "Atoms, molecules and ions",
+      "stem": "Which pair is correctly matched?",
+      "options": [
+        "Methanol — atom",
+        "Copper(II) sulphate — molecule",
+        "Carbon monoxide — ion",
+        "Ammonia — molecule"
+      ],
+      "correct": 3,
+      "source": "MRSM 2019 P1 Q1",
+      "sourcePage": 191,
+      "explanation": {
+        "en": "Ammonia is NH₃. Methanol and carbon monoxide are molecules; copper(II) sulphate consists of ions.",
+        "zh": "氨是 NH₃ 分子。甲醇与一氧化碳也是分子；硫酸铜则由离子组成。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0004",
+      "topic": "states",
+      "topicName": "States of matter",
+      "stem": "Diagram 1 shows the arrangement of particles in three states of matter at room temperature.",
+      "options": [
+        "Water; glucose; hydrogen",
+        "Water; hydrogen; glucose",
+        "Glucose; hydrogen; water",
+        "Hydrogen; water; glucose"
+      ],
+      "correct": 3,
+      "source": "Johor (Skudai) 2023 P1 Q1",
+      "sourcePage": 3,
+      "explanation": {
+        "en": "P is a gas (far apart), Q a liquid (close and irregular), and R a solid (closely packed and regular). Hydrogen, water and glucose match those states respectively.",
+        "zh": " P 是气体（粒子相距较远），Q 是液体（紧密但不规则），R 是固体（紧密且规则）。氢气、水、葡萄糖依次相符。"
+      },
+      "diagram": "assets/original-crops/q004.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "prompt": "What are substances P, Q and R at room temperature? (P; Q; R)",
+      "originalImage": true,
+      "imageWidth": 717,
+      "imageHeight": 237,
+      "cropBox": [
+        102,
+        83,
+        819,
+        320
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0024",
+      "topic": "states",
+      "topicName": "States of matter",
+      "stem": "Table 25 shows the melting and boiling points of substances J, K, L and M.",
+      "options": [
+        "J",
+        "K",
+        "L",
+        "M"
+      ],
+      "correct": 2,
+      "source": "Terengganu 2023 P1 Q25",
+      "sourcePage": 17,
+      "explanation": {
+        "en": "L is liquid near 25°C and freezes below 17.8°C. J is already a gas at room temperature, K remains liquid at 2°C, and M is already solid.",
+        "zh": " L 在约 25°C 为液体，低于 17.8°C 凝固。J 室温已是气态；K 在 2°C 仍为液态；M 室温已为固态。"
+      },
+      "prompt": "Which substance changes from liquid to solid when placed in a freezer at 2.0°C?",
+      "diagram": "assets/original-crops/q024.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 554,
+      "imageHeight": 232,
+      "cropBox": [
+        175,
+        77,
+        729,
+        309
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0026",
+      "topic": "states",
+      "topicName": "States of matter",
+      "stem": "Which of the following substances is a liquid at 100°C?",
+      "options": [
+        "P",
+        "Q",
+        "R",
+        "S"
+      ],
+      "correct": 2,
+      "source": "Kelantan 2023 P1 Q8",
+      "sourcePage": 18,
+      "explanation": {
+        "en": "A liquid must be above its melting point and below its boiling point. R: 80 < 100 < 196. P and Q are above boiling points; S is below melting point.",
+        "zh": "液体温度必须高于熔点、低于沸点。R：80 < 100 < 196。P、Q 已超过沸点，S 低于熔点。"
+      },
+      "diagram": "assets/original-crops/q026.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 752,
+      "imageHeight": 304,
+      "cropBox": [
+        60,
+        107,
+        812,
+        411
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0031",
+      "topic": "states",
+      "topicName": "States of matter",
+      "stem": "The diagram shows the arrangement of particles for substances X, Y and Z at room temperature.",
+      "options": [
+        "Bromine; magnesium; hydrogen",
+        "Hydrogen; bromine; magnesium",
+        "Hydrogen; magnesium; bromine",
+        "Magnesium; bromine; hydrogen"
+      ],
+      "correct": 3,
+      "source": "Kedah 2023 P1 Q25",
+      "sourcePage": 22,
+      "explanation": {
+        "en": "X has an ordered solid arrangement, Y is liquid, Z is gas. Magnesium is solid, bromine liquid and hydrogen gas at room temperature.",
+        "zh": " X 是规则排列的固体，Y 是液体，Z 是气体。室温时镁为固体、溴为液体、氢为气体。"
+      },
+      "diagram": "assets/original-crops/q031.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "prompt": "What are substances X, Y and Z? (X; Y; Z)",
+      "originalImage": true,
+      "imageWidth": 772,
+      "imageHeight": 279,
+      "cropBox": [
+        74,
+        142,
+        846,
+        421
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0069",
+      "topic": "states",
+      "topicName": "States of matter",
+      "stem": "Table 1 shows the melting and boiling points of some substances.",
+      "options": [
+        "I and II",
+        "I and III",
+        "II and IV",
+        "III and IV"
+      ],
+      "correct": 3,
+      "source": "Kelantan 2022 P1 Q7",
+      "sourcePage": 50,
+      "explanation": {
+        "en": "At room temperature (approximately 25°C), a substance is gaseous if the temperature exceeds its boiling point. R (20°C) and S (−10°C) meet this; P and Q are below their melting points.",
+        "zh": "室温约25°C，高于沸点时物质呈气态。R的沸点20°C，S的沸点−10°C，均低于室温；P和Q在室温低于各自熔点。"
+      },
+      "prompt": "Which substances are gases at room temperature?\nI. P\nII. Q\nIII. R\nIV. S",
+      "diagram": "assets/original-crops/q069.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 648,
+      "imageHeight": 307,
+      "cropBox": [
+        178,
+        90,
+        826,
+        397
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0079",
+      "topic": "states",
+      "topicName": "States of matter",
+      "stem": "The diagram shows the arrangement of particles in materials P, Q and R at room temperature.",
+      "options": [
+        "Bromine; magnesium; oxygen",
+        "Oxygen; bromine; magnesium",
+        "Oxygen; magnesium; bromine",
+        "Magnesium; bromine; oxygen"
+      ],
+      "correct": 2,
+      "source": "Melaka 2022 P1 Q29",
+      "sourcePage": 57,
+      "explanation": {
+        "en": "P shows widely spaced gas particles (oxygen), Q ordered solid particles (magnesium), and R close disordered liquid particles (bromine). Other combinations place one or more substances in the wrong state.",
+        "zh": "P是粒子相距较远的气体（氧气），Q是排列规则的固体（镁），R是紧密但无序的液体（溴）。其余组合至少有一种物质的状态错误。"
+      },
+      "prompt": "What are the substances P, Q and R? (P; Q; R)",
+      "diagram": "assets/original-crops/q079.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 723,
+      "imageHeight": 214,
+      "cropBox": [
+        75,
+        105,
+        798,
+        319
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0086",
+      "topic": "states",
+      "topicName": "States of matter",
+      "stem": "Table 1 shows melting and boiling points of substances P, Q, R and S.",
+      "options": [
+        "Q only",
+        "R only",
+        "Q and S",
+        "R and S"
+      ],
+      "correct": 2,
+      "source": "Pahang (Jerantut) 2022 P1 Q4",
+      "sourcePage": 62,
+      "explanation": {
+        "en": "At approximately 25°C, Q and S are above their melting points and below their boiling points. P has boiled (−15°C), and R is below its melting point (35°C), so it is solid.",
+        "zh": "室温约25°C，Q和S均高于自身熔点且低于沸点，因此为液体。P已超过沸点−15°C；R低于熔点35°C，呈固态。"
+      },
+      "prompt": "Which substances are liquids at room temperature?",
+      "diagram": "assets/original-crops/q086.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 728,
+      "imageHeight": 316,
+      "cropBox": [
+        63,
+        102,
+        791,
+        418
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0107",
+      "topic": "states",
+      "topicName": "States of matter",
+      "stem": "Table 1 shows the melting and boiling points of four substances.",
+      "options": [
+        "W",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "correct": 2,
+      "source": "Putrajaya 2022 P1 Q4",
+      "sourcePage": 77,
+      "explanation": {
+        "en": "Y melts at 80°C and boils at 196°C, so it is liquid at 100°C. W and X are above their boiling points, whereas Z is below its melting point.",
+        "zh": "Y的熔点为80°C，沸点为196°C，所以100°C时呈液态。W和X已超过沸点；Z低于熔点，为固态。"
+      },
+      "prompt": "Which substance is a liquid at 100°C?",
+      "diagram": "assets/original-crops/q107.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 717,
+      "imageHeight": 288,
+      "cropBox": [
+        117,
+        111,
+        834,
+        399
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0118",
+      "topic": "states",
+      "topicName": "States of matter",
+      "stem": "What is the type of particle and state of matter of acetamide at room conditions?",
+      "options": [
+        "Atom; liquid",
+        "Ion; gas",
+        "Molecule; solid"
+      ],
+      "correct": 2,
+      "source": "Terengganu 2021 P1 Q1",
+      "sourcePage": 85,
+      "explanation": {
+        "en": "Acetamide is a molecular compound and a solid at room conditions. It is neither an atomic liquid nor an ionic gas.",
+        "zh": "乙酰胺是分子化合物，室温下为固体，不是原子液体或离子气体。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0121",
+      "topic": "states",
+      "topicName": "States of matter",
+      "stem": "Which diagram represents the arrangement of molecules in hydrogen gas?",
+      "options": [
+        "Diagram A",
+        "Diagram B",
+        "Diagram C"
+      ],
+      "correct": 2,
+      "source": "Kelantan 2021 P1 Q2",
+      "sourcePage": 88,
+      "explanation": {
+        "en": "C represents gas particles spaced far apart. A is the regular close arrangement of a solid; B is the close irregular arrangement of a liquid. Each circle is a symbolic particle, not a drawing of the H₂ molecular structure.",
+        "zh": "C显示气体粒子相距较远。A是固体紧密规则的排列，B为液体紧密无序的排列。圆圈仅象征粒子，并非H₂分子结构图。"
+      },
+      "imageOptions": true,
+      "diagram": "assets/original-crops/q121.png",
+      "diagramAlt": "Original source answer diagrams for this question",
+      "originalImage": true,
+      "imageWidth": 318,
+      "imageHeight": 599,
+      "cropBox": [
+        91,
+        103,
+        409,
+        702
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0124",
+      "topic": "states",
+      "topicName": "States of matter",
+      "stem": "Table 3 shows the melting and boiling points of four substances.",
+      "options": [
+        "P",
+        "Q",
+        "R",
+        "S"
+      ],
+      "correct": 0,
+      "source": "Kelantan 2021 P1 Q20",
+      "sourcePage": 91,
+      "explanation": {
+        "en": "P is between its melting point −17°C and boiling point 58°C at room temperature. Q and S have higher melting points and are solid; R is above its boiling point −10°C and is gas.",
+        "zh": "P在室温下介于熔点−17°C和沸点58°C之间，呈液态。Q和S的熔点高于室温，为固态；R超过沸点−10°C，呈气态。"
+      },
+      "prompt": "Which substance is a liquid at room temperature?",
+      "diagram": "assets/original-crops/q124.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 642,
+      "imageHeight": 330,
+      "cropBox": [
+        137,
+        87,
+        779,
+        417
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0149",
+      "topic": "states",
+      "topicName": "States of matter",
+      "stem": "Table 17 shows the melting and boiling points of substance P.",
+      "options": [
+        "Solid",
+        "Liquid",
+        "Solid and liquid",
+        "Liquid and gas"
+      ],
+      "correct": 1,
+      "source": "SBP 2021 P1 Q17",
+      "sourcePage": 111,
+      "explanation": {
+        "en": "100°C lies between 78°C and 245°C, so P is liquid. The two-phase mixtures occur at the melting or boiling point; below melting point P is solid.",
+        "zh": "100°C 介于 78°C 和 245°C 之间，因此 P 为液体。两相共存发生于熔点或沸点；低于熔点是固体。"
+      },
+      "prompt": "What is the physical state of substance P at 100°C?",
+      "diagram": "assets/original-crops/q149.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 723,
+      "imageHeight": 179,
+      "cropBox": [
+        123,
+        84,
+        846,
+        263
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0001",
+      "topic": "changes",
+      "topicName": "Changes of state",
+      "stem": "Which of the following processes changes gas into liquid?",
+      "options": [
+        "Melting",
+        "Boiling",
+        "Condensation",
+        "Sublimation"
+      ],
+      "correct": 2,
+      "source": "Johor 2023 P1 Q1",
+      "sourcePage": 1,
+      "explanation": {
+        "en": "Condensation changes gas to liquid. Melting changes solid to liquid; boiling changes liquid to gas; sublimation changes solid directly to gas.",
+        "zh": "凝结是气体变成液体。熔化是固体变液体；沸腾是液体变气体；升华是固体直接变气体。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0007",
+      "topic": "changes",
+      "topicName": "Changes of state",
+      "stem": "Diagram 1 shows the arrangement of particles of a substance that undergoes process Y at room temperature.",
+      "options": [
+        "Chlorine",
+        "Bromine",
+        "Iodine",
+        "Oxygen"
+      ],
+      "correct": 2,
+      "source": "Johor (Pasir Gudang) 2023 P1 Q1",
+      "sourcePage": 6,
+      "explanation": {
+        "en": "Iodine can sublime directly from solid to vapour. Chlorine and oxygen are gases at room temperature, while bromine is a liquid.",
+        "zh": "碘可由固体直接升华为蒸气。氯与氧在室温下为气体，溴为液体。"
+      },
+      "prompt": "Which substance undergoes process Y?",
+      "diagram": "assets/original-crops/q007.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 584,
+      "imageHeight": 259,
+      "cropBox": [
+        106,
+        148,
+        690,
+        407
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0010",
+      "topic": "changes",
+      "topicName": "Changes of state",
+      "stem": "Heat is absorbed or released during changes of state. Which pair is correctly matched?",
+      "options": [
+        "Melting — heat released",
+        "Boiling — heat released",
+        "Sublimation — heat absorbed",
+        "Deposition — heat absorbed"
+      ],
+      "correct": 2,
+      "source": "Johor (Tangkak) 2023 P1 Q3",
+      "sourcePage": 8,
+      "explanation": {
+        "en": "Sublimation absorbs energy to overcome attractions. Melting and boiling also absorb heat; deposition releases heat.",
+        "zh": "升华吸热以克服粒子间吸引力。熔化和沸腾也吸热；凝华则放热。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0028",
+      "topic": "changes",
+      "topicName": "Changes of state",
+      "stem": "Diagram 2 shows the formation of dew on leaves in the morning.",
+      "options": [
+        "Evaporation — absorbed",
+        "Evaporation — released",
+        "Condensation — absorbed",
+        "Condensation — released"
+      ],
+      "correct": 3,
+      "source": "Perak 2023 P1 Q2",
+      "sourcePage": 19,
+      "explanation": {
+        "en": "Water vapour cools and condenses into liquid droplets, releasing heat. Evaporation is the opposite process and absorbs heat.",
+        "zh": "水蒸气冷却凝结成水滴，释放热量。蒸发方向相反并吸热。"
+      },
+      "prompt": "What process and energy change are involved during dew formation?",
+      "diagram": "assets/original-crops/q028.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 259,
+      "imageHeight": 351,
+      "cropBox": [
+        304,
+        96,
+        563,
+        447
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0035",
+      "topic": "changes",
+      "topicName": "Changes of state",
+      "stem": "Diagram 2 shows the arrangement of particles during a change of state.",
+      "options": [
+        "Naphthalene",
+        "Table salt",
+        "Glucose",
+        "Vinegar"
+      ],
+      "correct": 0,
+      "source": "Negeri Sembilan 2023 P1 Q3",
+      "sourcePage": 25,
+      "explanation": {
+        "en": "Naphthalene sublimes. Table salt and glucose do not readily sublime under ordinary conditions; vinegar is a liquid mixture.",
+        "zh": "萘容易升华。食盐与葡萄糖在普通条件下不会轻易升华；醋是液体混合物。"
+      },
+      "prompt": "Which of the following substances undergoes process X?",
+      "diagram": "assets/original-crops/q035.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 632,
+      "imageHeight": 239,
+      "cropBox": [
+        149,
+        83,
+        781,
+        322
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0048",
+      "topic": "changes",
+      "topicName": "Changes of state",
+      "stem": "Which change of state causes an overall increase in the kinetic energy of particles?",
+      "options": [
+        "Ice → steam",
+        "Water → ice",
+        "Steam → water",
+        "Steam → ice"
+      ],
+      "correct": 0,
+      "source": "SBP 2023 P1 Q16",
+      "sourcePage": 36,
+      "explanation": {
+        "en": "Heating ice to steam raises the temperature and thus the average kinetic energy overall (at phase-change plateaux it stays constant). The other changes involve cooling and heat release.",
+        "zh": "冰加热至水蒸气的整体过程温度升高，平均动能增加（相变平台期间动能不变）。其他变化属于冷却及放热。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0060",
+      "topic": "changes",
+      "topicName": "Changes of state",
+      "stem": "The diagram shows the arrangement of particles during a change of state.",
+      "options": [
+        "Melting",
+        "Condensation",
+        "Evaporation",
+        "Sublimation"
+      ],
+      "correct": 0,
+      "source": "Selangor Set 3 2022 P1 Q14",
+      "sourcePage": 43,
+      "explanation": {
+        "en": "The particles change from an ordered solid to a closely packed, irregular liquid, which is melting. Condensation is gas to liquid; evaporation is liquid to gas; sublimation is solid to gas.",
+        "zh": "粒子从排列规则的固体变为紧密但排列不规则的液体，即熔化。凝结是气体变液体；蒸发是液体变气体；升华是固体变气体。"
+      },
+      "prompt": "Which of the following is process X?",
+      "diagram": "assets/original-crops/q060.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 577,
+      "imageHeight": 248,
+      "cropBox": [
+        215,
+        87,
+        792,
+        335
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0068",
+      "topic": "changes",
+      "topicName": "Changes of state",
+      "stem": "The diagram shows water droplets on the outside of a glass containing a cold drink.",
+      "options": [
+        "Evaporation; energy absorbed",
+        "Evaporation; energy released",
+        "Condensation; energy absorbed",
+        "Condensation; energy released"
+      ],
+      "correct": 3,
+      "source": "Kelantan 2022 P1 Q3",
+      "sourcePage": 49,
+      "explanation": {
+        "en": "Water vapour in the air cools on the glass and condenses into liquid droplets, releasing heat. Evaporation is the reverse process and absorbs heat; condensation does not absorb heat.",
+        "zh": "空气中的水蒸气遇冷在杯壁凝结成液滴，释放热量。蒸发是相反过程，需要吸热；凝结并非吸热。"
+      },
+      "prompt": "What process and energy change are involved?",
+      "diagram": "assets/original-crops/q068.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 544,
+      "imageHeight": 297,
+      "cropBox": [
+        205,
+        107,
+        749,
+        404
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0078",
+      "topic": "changes",
+      "topicName": "Changes of state",
+      "stem": "The diagram shows the arrangement of particles undergoing process X.",
+      "options": [
+        "Process X is sublimation",
+        "Forces of attraction between the particles become stronger",
+        "Heat is absorbed from the surroundings",
+        "At the end of process X, particle kinetic energy is highest"
+      ],
+      "correct": 1,
+      "source": "Kedah 2022 P1 Q25",
+      "sourcePage": 56,
+      "explanation": {
+        "en": "Gas changes directly to solid (deposition). The attractive forces become stronger as particles pack together. Sublimation is the reverse; deposition releases heat and particles have less kinetic energy as the gas cools.",
+        "zh": "气体直接变成固体是凝华，粒子靠近时吸引力增强。升华是相反过程；凝华释放热量，气体冷却时粒子动能降低。"
+      },
+      "prompt": "Which statement is correct about process X?",
+      "diagram": "assets/original-crops/q078.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 507,
+      "imageHeight": 171,
+      "cropBox": [
+        191,
+        93,
+        698,
+        264
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0084",
+      "topic": "changes",
+      "topicName": "Changes of state",
+      "stem": "The diagram shows particles of a substance undergoing process Y.",
+      "options": [
+        "I and IV",
+        "I and III",
+        "II and III",
+        "II and IV"
+      ],
+      "correct": 3,
+      "source": "Pahang (Jerantut) 2022 P1 Q2",
+      "sourcePage": 60,
+      "explanation": {
+        "en": "Process Y is sublimation (solid directly to gas). Iodine and naphthalene sublime. Bromine is liquid and chlorine is gas at room temperature, so neither is the solid undergoing this change.",
+        "zh": "Y是升华，即固体直接变气体。碘和萘可以升华。溴在室温呈液态，氯呈气态，不是图中进行升华的固体。"
+      },
+      "prompt": "Which substances undergo process Y?\nI. Bromine\nII. Iodine\nIII. Chlorine\nIV. Naphthalene",
+      "diagram": "assets/original-crops/q084.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 583,
+      "imageHeight": 274,
+      "cropBox": [
+        121,
+        129,
+        704,
+        403
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0093",
+      "topic": "changes",
+      "topicName": "Changes of state",
+      "stem": "The diagram shows the arrangement of particles undergoing process Y.",
+      "options": [
+        "I and IV",
+        "I and III",
+        "II and III",
+        "II and IV"
+      ],
+      "correct": 3,
+      "source": "Pulau Pinang (Set 2) 2022 P1 Q3",
+      "sourcePage": 67,
+      "explanation": {
+        "en": "The ordered solid becomes a gas directly, i.e. sublimation. Iodine and naphthalene sublime; bromine is liquid and chlorine is gaseous at room temperature.",
+        "zh": "规则排列的固体直接变气体，即升华。碘和萘会升华；室温下溴为液体而氯为气体。"
+      },
+      "prompt": "Which substances undergo process Y?\nI. Bromine\nII. Iodine\nIII. Chlorine\nIV. Naphthalene",
+      "diagram": "assets/original-crops/q093.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 369,
+      "imageHeight": 169,
+      "cropBox": [
+        237,
+        113,
+        606,
+        282
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0096",
+      "topic": "changes",
+      "topicName": "Changes of state",
+      "stem": "Which physical processes change liquid into gas?\nI. Boiling\nII. Condensation\nIII. Evaporation\nIV. Sublimation",
+      "options": [
+        "I and II",
+        "I and III",
+        "II and IV",
+        "III and IV"
+      ],
+      "correct": 1,
+      "source": "Perlis 2022 P1 Q1",
+      "sourcePage": 69,
+      "explanation": {
+        "en": "Both boiling and evaporation convert liquid to gas. Condensation is gas to liquid; sublimation is solid directly to gas.",
+        "zh": "沸腾及蒸发都是液体变气体。凝结是气体变液体；升华是固体直接变气体。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0105",
+      "topic": "changes",
+      "topicName": "Changes of state",
+      "stem": "Dry ice in an ice-cream cake box changes into vapour. What process and heat energy change occur?",
+      "options": [
+        "Deposition — released",
+        "Sublimation — absorbed",
+        "Deposition — absorbed",
+        "Sublimation — released"
+      ],
+      "correct": 1,
+      "source": "SBP 2022 P1 Q31",
+      "sourcePage": 75,
+      "explanation": {
+        "en": "Dry ice (solid CO₂) changes directly into gas by sublimation, absorbing energy. Deposition is gas directly to solid and releases energy.",
+        "zh": "干冰（固态 CO₂）直接升华成气体并吸热。凝华是气体直接变固体并放热。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0111",
+      "topic": "changes",
+      "topicName": "Changes of state",
+      "stem": "The diagram shows a natural water cycle.",
+      "options": [
+        "Evaporation; absorbed",
+        "Freezing; released",
+        "Condensation; absorbed",
+        "Boiling; released"
+      ],
+      "correct": 0,
+      "source": "Johor 2021 P1 Q16",
+      "sourcePage": 80,
+      "explanation": {
+        "en": "Liquid water changes to water vapour at the surface by evaporation, absorbing heat. Freezing is liquid to solid; condensation is gas to liquid and releases heat; boiling absorbs heat and occurs throughout the liquid at the boiling point.",
+        "zh": "液态水从表面蒸发成水蒸气，吸收热量。凝固是液变固；凝结是气变液并放热；沸腾需要吸热，在沸点整个液体中发生。"
+      },
+      "prompt": "What is process X and the energy change involved?",
+      "diagram": "assets/original-crops/q111.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 576,
+      "imageHeight": 389,
+      "cropBox": [
+        232,
+        139,
+        808,
+        528
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0116",
+      "topic": "changes",
+      "topicName": "Changes of state",
+      "stem": "The diagram shows particles before and after a change of state.",
+      "options": [
+        "Sublimation",
+        "Condensation",
+        "Evaporation",
+        "Melting"
+      ],
+      "correct": 3,
+      "source": "Selangor (Set 2) 2021 P1 Q14",
+      "sourcePage": 84,
+      "explanation": {
+        "en": "The regular, closely packed solid becomes an irregular but still closely packed liquid, so X is melting. Sublimation is solid to gas; condensation gas to liquid; evaporation liquid to gas.",
+        "zh": "规则且紧密排列的固体变成紧密但无序的液体，所以X为熔化。升华为固变气；凝结为气变液；蒸发为液变气。"
+      },
+      "prompt": "Which of the following is process X?",
+      "diagram": "assets/original-crops/q116.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 740,
+      "imageHeight": 250,
+      "cropBox": [
+        132,
+        99,
+        872,
+        349
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0122",
+      "topic": "changes",
+      "topicName": "Changes of state",
+      "stem": "The diagram shows the interconversion of the states of matter of a substance.",
+      "options": [
+        "P",
+        "Q",
+        "R"
+      ],
+      "correct": 2,
+      "source": "Kelantan 2021 P1 Q8",
+      "sourcePage": 89,
+      "explanation": {
+        "en": "R shows water changing to steam, which absorbs thermal energy. The arrows marked P (steam to ice) and Q (water to ice) are heat-releasing changes.",
+        "zh": "R表示水变成水蒸气，需要吸收热能。P（蒸气变冰）和Q（水变冰）所标示的方向都是放热过程。"
+      },
+      "prompt": "Which process involves the absorption of heat energy?",
+      "diagram": "assets/original-crops/q122.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 486,
+      "imageHeight": 385,
+      "cropBox": [
+        235,
+        114,
+        721,
+        499
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0169",
+      "topic": "changes",
+      "topicName": "Changes of state",
+      "stem": "The diagram shows an example of a change of state from ice to water.",
+      "options": [
+        "Freezing",
+        "Melting",
+        "Boiling",
+        "Condensation"
+      ],
+      "correct": 1,
+      "source": "SMKA and SABK (Set 3) 2021 P1 Q1",
+      "sourcePage": 124,
+      "explanation": {
+        "en": "Melting is solid to liquid. Freezing is liquid to solid, boiling is liquid to gas, and condensation is gas to liquid.",
+        "zh": "熔化是固体变液体。凝固是液体变固体，沸腾是液体变气体，凝结是气体变液体。"
+      },
+      "prompt": "What process occurs when heat is absorbed by ice?",
+      "diagram": "assets/original-crops/q169.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 690,
+      "imageHeight": 280,
+      "cropBox": [
+        99,
+        68,
+        789,
+        348
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0189",
+      "topic": "changes",
+      "topicName": "Changes of state",
+      "stem": "Which physical processes involve absorption of heat energy?\nI. Melting\nII. Freezing\nIII. Evaporation\nIV. Condensation",
+      "options": [
+        "I and II",
+        "I and IV",
+        "III and IV",
+        "I and III"
+      ],
+      "correct": 3,
+      "source": "Kelantan 2020 P1 Q17",
+      "sourcePage": 138,
+      "explanation": {
+        "en": "Melting and evaporation require heat to overcome particle attractions. Freezing and condensation release heat.",
+        "zh": "熔化和蒸发需要吸热以克服粒子间吸引力，凝固与凝结则放热。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0223",
+      "topic": "changes",
+      "topicName": "Changes of state",
+      "stem": "Which process occurs when the volume of water in a pot decreases during a hot day?",
+      "options": [
+        "Condensation",
+        "Sublimation",
+        "Evaporation",
+        "Boiling"
+      ],
+      "correct": 2,
+      "source": "SBP 2020 P1 Q1",
+      "sourcePage": 164,
+      "explanation": {
+        "en": "Evaporation occurs from the liquid surface below its boiling point. Condensation forms liquid; sublimation starts with a solid; boiling requires the boiling point at the stated pressure.",
+        "zh": "蒸发可在低于沸点时从液体表面发生。凝结形成液体；升华从固体开始；沸腾需达到一定气压下的沸点。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0247",
+      "topic": "changes",
+      "topicName": "Changes of state",
+      "stem": "Which of the following shows sublimation?",
+      "options": [
+        "Bromine vapour spreads throughout a gas jar",
+        "Ice changes into liquid at room temperature",
+        "Naphthalene balls in a cupboard become smaller",
+        "The volume of perfume decreases in an open bottle"
+      ],
+      "correct": 2,
+      "source": "Pahang (Set 1) 2019 P1 Q19",
+      "sourcePage": 178,
+      "explanation": {
+        "en": "Naphthalene changes directly from solid to vapour. A is diffusion, B is melting, and D is evaporation.",
+        "zh": "萘直接由固体变蒸气。A 是扩散，B 是熔化，D 是蒸发。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0271",
+      "topic": "changes",
+      "topicName": "Changes of state",
+      "stem": "Which substance undergoes sublimation when heated?",
+      "options": [
+        "Iodine",
+        "Chlorine",
+        "Sodium chloride",
+        "Lead(II) bromide"
+      ],
+      "correct": 0,
+      "source": "SBP 2019 P1 Q1",
+      "sourcePage": 195,
+      "explanation": {
+        "en": "Iodine readily sublimes under the school-laboratory conditions implied. Chlorine is a gas, while sodium chloride and lead(II) bromide are ionic solids that do not readily sublime.",
+        "zh": "碘在题目所指的学校实验条件下容易升华。氯是气体，氯化钠和溴化铅(II) 是不易升华的离子固体。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0174",
+      "topic": "diffusion",
+      "topicName": "Diffusion and kinetic theory",
+      "stem": "Diagram 11 shows particle movement after a period of time.",
+      "options": [
+        "Diffusion",
+        "Sublimation",
+        "Evaporation",
+        "Freezing"
+      ],
+      "correct": 0,
+      "source": "Johor (Set 1) 2020 P1 Q28",
+      "sourcePage": 127,
+      "explanation": {
+        "en": "Diffusion is the random spreading of particles from a higher to a lower concentration. The other processes are changes of physical state rather than mixing.",
+        "zh": "扩散是粒子随机运动，从高浓度向低浓度区域扩散。其余选项是物态变化，不是混合过程。"
+      },
+      "prompt": "What process occurs in the diagram?",
+      "diagram": "assets/original-crops/q174.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 458,
+      "imageHeight": 269,
+      "cropBox": [
+        255,
+        70,
+        713,
+        339
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0196",
+      "topic": "diffusion",
+      "topicName": "Diffusion and kinetic theory",
+      "stem": "Diagram 1 shows the apparatus for investigating process 1.",
+      "options": [
+        "Condensation",
+        "Diffusion",
+        "Evaporation",
+        "Sublimation"
+      ],
+      "correct": 1,
+      "source": "Melaka 2020 P1 Q4",
+      "sourcePage": 142,
+      "explanation": {
+        "en": "Bromine gas particles move randomly and mix with air particles: diffusion. This is not condensation, evaporation or sublimation because both substances are already gases.",
+        "zh": "溴气粒子随机运动并与空气粒子混合，这是扩散。两者已经是气体，不涉及凝结、蒸发或升华。"
+      },
+      "prompt": "What is process 1?",
+      "diagram": "assets/original-crops/q196.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 644,
+      "imageHeight": 377,
+      "cropBox": [
+        150,
+        66,
+        794,
+        443
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0236",
+      "topic": "diffusion",
+      "topicName": "Diffusion and kinetic theory",
+      "stem": "Which of the following statements is true?",
+      "options": [
+        "Particles in all matter only vibrate",
+        "The size of particles in all matter is the same",
+        "All matter consists of tiny, discrete particles",
+        "The kinetic energy of matter increases when the mass of particles increases"
+      ],
+      "correct": 2,
+      "source": "Kelantan 2019 P1 Q1",
+      "sourcePage": 171,
+      "explanation": {
+        "en": "Matter is composed of tiny discrete particles. Liquid and gas particles move beyond vibration. Particle sizes vary. At a given temperature, average translational kinetic energy of ideal gas particles does not depend on mass.",
+        "zh": "物质由微小且不连续的粒子组成。液体及气体粒子不只振动，粒子大小可以不同。在相同温度下，理想气体粒子的平均平动动能不取决于质量。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0022",
+      "topic": "heating",
+      "topicName": "Heating curves",
+      "stem": "Diagram 1 shows a heating curve of solid Z.",
+      "options": [
+        "Freezing point; liquid",
+        "Melting point; solid",
+        "Freezing point; solid and liquid",
+        "Melting point; solid and liquid"
+      ],
+      "correct": 3,
+      "source": "Terengganu 2023 P1 Q1",
+      "sourcePage": 15,
+      "explanation": {
+        "en": "RS is the first horizontal segment while heating: melting. X is the melting point; solid and liquid coexist until melting is complete. The curve is not a cooling curve.",
+        "zh": " RS 是加热过程的第一个水平区段，即熔化。X 是熔点，此时固体与液体共存直至熔化完成，并非冷却过程。"
+      },
+      "diagram": "assets/original-crops/q022.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "prompt": "What are point X and the physical state of Z from R to S?",
+      "originalImage": true,
+      "imageWidth": 730,
+      "imageHeight": 432,
+      "cropBox": [
+        56,
+        93,
+        786,
+        525
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0076",
+      "topic": "heating",
+      "topicName": "Heating curves",
+      "stem": "The diagram shows the heating curve of solid Q, heated from room temperature to 258°C.",
+      "options": [
+        "Q exists as liquid at 258°C",
+        "Q exists as solid at t₁",
+        "Q exists as liquid at t₂",
+        "The boiling point of Q is 105°C"
+      ],
+      "correct": 2,
+      "source": "Kedah 2022 P1 Q8",
+      "sourcePage": 55,
+      "explanation": {
+        "en": "At t₂ the melting plateau ends and Q is liquid. At 258°C boiling occurs (liquid and gas coexist during the plateau); t₁ marks the start of melting, and 105°C is the melting point, not boiling point.",
+        "zh": " t₂ 是熔化平台结束时，Q 为液体。258°C 为沸点，沸腾平台液气共存。t₁ 为开始熔化；105°C 是熔点。"
+      },
+      "diagram": "assets/original-crops/q076.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "prompt": "Which statement is correct?",
+      "originalImage": true,
+      "imageWidth": 539,
+      "imageHeight": 342,
+      "cropBox": [
+        215,
+        151,
+        754,
+        493
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0101",
+      "topic": "heating",
+      "topicName": "Heating curves",
+      "stem": "Diagram 8 shows the heating curve of solid acetic acid.",
+      "options": [
+        "No heat is absorbed in the first 2 minutes",
+        "Acetic acid needs 8 minutes to melt completely",
+        "Acetic acid undergoes a physical change between the second and sixth minute",
+        "The attraction between particles becomes stronger after 6 minutes"
+      ],
+      "correct": 2,
+      "source": "MRSM 2022 P1 Q16",
+      "sourcePage": 73,
+      "explanation": {
+        "en": "The plateau between minutes 2 and 6 represents melting, a physical change. Heat is absorbed throughout, melting ends at minute 6, and subsequent heating does not strengthen particle attractions.",
+        "zh": "第 2 至第 6 分钟的水平区段代表熔化，是物理变化。全程吸热，第 6 分钟完成熔化；之后继续加热不会加强粒子间吸引力。"
+      },
+      "diagram": "assets/original-crops/q101.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "prompt": "Which statement can be deduced?",
+      "originalImage": true,
+      "imageWidth": 651,
+      "imageHeight": 572,
+      "cropBox": [
+        148,
+        94,
+        799,
+        666
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0146",
+      "topic": "heating",
+      "topicName": "Heating curves",
+      "stem": "Diagram 2 shows the heating curve of substance M.",
+      "options": [
+        "P to Q",
+        "Q to R",
+        "R to S",
+        "S to T"
+      ],
+      "correct": 1,
+      "source": "MRSM 2021 P1 Q17",
+      "sourcePage": 109,
+      "explanation": {
+        "en": "Q to R is the melting plateau where solid and liquid coexist. P–Q is solid heating; R–S is liquid heating; S–T is the boiling plateau (liquid and gas).",
+        "zh": " Q–R 是熔化平台，固液共存。P–Q 为固体升温，R–S 为液体升温，S–T 为沸腾平台（气液共存）。"
+      },
+      "diagram": "assets/original-crops/q146.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "prompt": "In which section does M exist as a mixture of solid and liquid?",
+      "originalImage": true,
+      "imageWidth": 591,
+      "imageHeight": 482,
+      "cropBox": [
+        202,
+        82,
+        793,
+        564
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0152",
+      "topic": "heating",
+      "topicName": "Heating curves",
+      "stem": "Diagram 1 shows the graph of temperature against time for a sample of lead.",
+      "options": [
+        "W",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "correct": 1,
+      "source": "Sabah SMK Kuhara 2021 P1 Q4",
+      "sourcePage": 113,
+      "explanation": {
+        "en": "X is the plateau during heating, where lead melts. W is solid heating; Y is cooling in the liquid phase; Z is freezing during cooling.",
+        "zh": " X 为加热时的水平区段，即熔化。W 是固体升温，Y 为液体冷却，Z 为冷却时的凝固区段。"
+      },
+      "diagram": "assets/original-crops/q152.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "prompt": "Which labelled point represents the melting process?",
+      "originalImage": true,
+      "imageWidth": 441,
+      "imageHeight": 275,
+      "cropBox": [
+        255,
+        63,
+        696,
+        338
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0166",
+      "topic": "heating",
+      "topicName": "Heating curves",
+      "stem": "Diagram 4 shows the heating curve of naphthalene.",
+      "options": [
+        "Heat is released to overcome attractions",
+        "Heat is absorbed to attract particles to each other",
+        "Heat is released to attract particles to each other",
+        "Heat is absorbed to overcome attraction between particles"
+      ],
+      "correct": 3,
+      "source": "SMKA and SABK (Set 2) 2021 P1 Q7",
+      "sourcePage": 123,
+      "explanation": {
+        "en": "At the melting point, heat absorbed increases potential energy by overcoming particle attractions rather than increasing average kinetic energy, so temperature remains constant.",
+        "zh": "熔点时吸收的热量用于克服粒子之间的吸引力，增加势能，而非增加平均动能，因此温度保持不变。"
+      },
+      "prompt": "Why does temperature not change between t₁ and t₂?",
+      "diagram": "assets/original-crops/q166.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 521,
+      "imageHeight": 350,
+      "cropBox": [
+        166,
+        52,
+        687,
+        402
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0110",
+      "topic": "cooling",
+      "topicName": "Cooling curves",
+      "stem": "Diagram 6 shows the cooling curve of liquid X.",
+      "options": [
+        "The physical state from t₁ to t₂ is liquid and solid",
+        "Attraction forces are overcome at t₂",
+        "All particles vibrate in fixed positions at t₁",
+        "The freezing point is Y°C"
+      ],
+      "correct": 0,
+      "source": "Johor 2021 P1 Q13",
+      "sourcePage": 79,
+      "explanation": {
+        "en": "The horizontal segment t₁–t₂ is freezing: liquid and solid coexist as heat is released. Attractions are formed, not overcome; at t₁ freezing just begins. The freezing point is X°C, not Y°C.",
+        "zh": " t₁–t₂ 为凝固平台，固液共存并放热。粒子间吸引力形成而不是被克服；t₁ 才开始凝固。凝固点为 X°C，而非 Y°C。"
+      },
+      "diagram": "assets/original-crops/q110.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "prompt": "Which statement is correct?",
+      "originalImage": true,
+      "imageWidth": 386,
+      "imageHeight": 373,
+      "cropBox": [
+        277,
+        72,
+        663,
+        445
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0132",
+      "topic": "cooling",
+      "topicName": "Cooling curves",
+      "stem": "The diagram shows the cooling curve of liquid A.",
+      "options": [
+        "All particles are liquid from t₁ to t₂",
+        "From t₂ to t₃ particles are packed but not orderly",
+        "Heat is released to the surroundings from t₁ to t₂ as liquid particles attract to form solid",
+        "Attractions are stronger from t₁ to t₂ than from t₂ to t₃"
+      ],
+      "correct": 2,
+      "source": "Kedah (Set 2) 2021 P1 Q25",
+      "sourcePage": 97,
+      "explanation": {
+        "en": "During freezing (t₁–t₂), heat is released as attractions form and the solid phase develops. Both phases coexist; during t₂–t₃ the solid cools with particles closely and regularly arranged.",
+        "zh": "凝固时（t₁–t₂）粒子形成吸引力，放热并形成固体。此间固液共存；t₂–t₃ 时固体冷却，粒子紧密有序排列。"
+      },
+      "diagram": "assets/original-crops/q132.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "prompt": "Which statement is correct?",
+      "originalImage": true,
+      "imageWidth": 500,
+      "imageHeight": 327,
+      "cropBox": [
+        238,
+        148,
+        738,
+        475
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0054",
+      "topic": "subatomic",
+      "topicName": "Subatomic particles",
+      "stem": "What are the subatomic particles in the nucleus?",
+      "options": [
+        "Neutron only",
+        "Proton and neutron",
+        "Electron and proton",
+        "Electron and neutron"
+      ],
+      "correct": 1,
+      "source": "Johor Tangkak 2022 P1 Q14",
+      "sourcePage": 39,
+      "explanation": {
+        "en": "The nucleus contains protons and (except protium) neutrons. Electrons occupy regions outside the nucleus.",
+        "zh": "原子核包含质子及中子（氕除外）。电子位于原子核外。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0120",
+      "topic": "subatomic",
+      "topicName": "Subatomic particles",
+      "stem": "Diagram 3 shows the structure of an atom.",
+      "options": [
+        "In the nucleus",
+        "In the nucleon",
+        "In the nuclear",
+        "In the shell"
+      ],
+      "correct": 0,
+      "source": "Terengganu 2021 P1 Q12",
+      "sourcePage": 87,
+      "explanation": {
+        "en": "Protons are located in the nucleus. A nucleon is itself a proton or neutron, not a location. Electrons occupy shells, and nuclear is an adjective rather than a structure.",
+        "zh": "质子位于原子核内。nucleon 是质子或中子本身，不是位置。电子位于电子层；nuclear 是形容词而非结构。"
+      },
+      "prompt": "Where is the proton located in this atomic structure?",
+      "diagram": "assets/original-crops/q120.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 485,
+      "imageHeight": 520,
+      "cropBox": [
+        305,
+        98,
+        790,
+        618
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0163",
+      "topic": "subatomic",
+      "topicName": "Subatomic particles",
+      "stem": "Diagram 1 shows a model of the structure of a carbon atom.",
+      "options": [
+        "Proton",
+        "Electron",
+        "Neutron",
+        "Nucleus"
+      ],
+      "correct": 1,
+      "source": "SMKA and SABK (Set 1) 2021 P1 Q1",
+      "sourcePage": 121,
+      "explanation": {
+        "en": "The electron has a much smaller mass than the proton or neutron. A nucleus contains nucleons and is not a single elementary subatomic particle.",
+        "zh": "电子的质量远小于质子和中子。原子核由核子组成，并非单一基本亚原子粒子。"
+      },
+      "prompt": "Which subatomic particle is the lightest?",
+      "diagram": "assets/original-crops/q163.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 451,
+      "imageHeight": 345,
+      "cropBox": [
+        369,
+        89,
+        820,
+        434
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0177",
+      "topic": "subatomic",
+      "topicName": "Subatomic particles",
+      "stem": "What are the subatomic particles in the nucleus of an atom?",
+      "options": [
+        "Protons, electrons and neutrons",
+        "Protons and electrons",
+        "Electrons and neutrons",
+        "Protons and neutrons"
+      ],
+      "correct": 3,
+      "source": "Johor (Set 2) 2020 P1 Q10",
+      "sourcePage": 129,
+      "explanation": {
+        "en": "Protons and neutrons are nuclear particles. Electrons are found outside the nucleus, so any option containing electrons is incorrect.",
+        "zh": "质子和中子是原子核内粒子。电子位于原子核外，因此含电子的选项错误。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0241",
+      "topic": "subatomic",
+      "topicName": "Subatomic particles",
+      "stem": "Which of the following is correct about an electron?",
+      "options": [
+        "Neutral subatomic particle",
+        "Has the same mass as a proton",
+        "Involves in chemical reaction",
+        "Located in the nucleus of an atom"
+      ],
+      "correct": 2,
+      "source": "Negeri Sembilan 2019 P1 Q14",
+      "sourcePage": 174,
+      "explanation": {
+        "en": "Electrons, particularly valence electrons, participate in chemical reactions. They are negatively charged, much lighter than protons, and located outside the nucleus.",
+        "zh": "电子，尤其是价电子，参与化学反应。电子带负电，质量远小于质子，且位于原子核外。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0002",
+      "topic": "model",
+      "topicName": "Development of atomic models",
+      "stem": "Which scientist discovered the electron?",
+      "options": [
+        "John Dalton",
+        "Ernest Rutherford",
+        "Niels Bohr",
+        "J. J. Thomson"
+      ],
+      "correct": 3,
+      "source": "Johor 2023 P1 Q2",
+      "sourcePage": 1,
+      "explanation": {
+        "en": "Thomson discovered the electron and proposed the positively charged sphere model. Dalton proposed indivisible atoms; Rutherford identified the nucleus; Bohr proposed fixed electron shells.",
+        "zh": "汤姆孙发现电子并提出带正电球体模型。道尔顿提出不可分割原子模型；卢瑟福发现原子核；玻尔提出电子分层排布。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0011",
+      "topic": "model",
+      "topicName": "Development of atomic models",
+      "stem": "Which scientist and discovery are correctly matched?",
+      "options": [
+        "Ernest Rutherford — neutron",
+        "J. J. Thomson — electron",
+        "James Chadwick — proton",
+        "John Dalton — proton"
+      ],
+      "correct": 1,
+      "source": "Johor (Muar) 2023 P1 Q1",
+      "sourcePage": 8,
+      "explanation": {
+        "en": "Thomson discovered the electron. Rutherford is associated with the nucleus/proton; Chadwick discovered the neutron; Dalton proposed the early atomic theory.",
+        "zh": "汤姆孙发现电子。卢瑟福与原子核、质子相关；查德威克发现中子；道尔顿提出早期原子理论。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0017",
+      "topic": "model",
+      "topicName": "Development of atomic models",
+      "stem": "Which subatomic particle was discovered by James Chadwick?",
+      "options": [
+        "Electron",
+        "Neutron",
+        "Nucleus",
+        "Proton"
+      ],
+      "correct": 1,
+      "source": "Johor Kota Tinggi (Set 1) 2023 P1 Q14",
+      "sourcePage": 12,
+      "explanation": {
+        "en": "Chadwick discovered the neutron. Thomson discovered the electron; Rutherford identified the nuclear model and proton.",
+        "zh": "查德威克发现中子。汤姆孙发现电子，卢瑟福提出原子核模型并发现质子。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0042",
+      "topic": "model",
+      "topicName": "Development of atomic models",
+      "stem": "Who discovered neutrons?",
+      "options": [
+        "Niels Bohr",
+        "J. J. Thomson",
+        "James Chadwick",
+        "Ernest Rutherford"
+      ],
+      "correct": 2,
+      "source": "Perlis 2023 P1 Q13",
+      "sourcePage": 31,
+      "explanation": {
+        "en": "Chadwick demonstrated the neutron; Bohr proposed electron shells, Thomson discovered electrons, and Rutherford identified the nucleus.",
+        "zh": "查德威克发现中子；玻尔提出电子层，汤姆孙发现电子，卢瑟福发现原子核。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0050",
+      "topic": "model",
+      "topicName": "Development of atomic models",
+      "stem": "Which of the following atomic models was presented by Niels Bohr?",
+      "options": [
+        "Model A",
+        "Model B",
+        "Model C",
+        "Model D"
+      ],
+      "correct": 2,
+      "source": "Putrajaya 2023 P1 Q1",
+      "sourcePage": 37,
+      "explanation": {
+        "en": "Bohr proposed specific electron shells around a nucleus (C). A corresponds to Thomson's model without a nucleus; B has a nucleus but no defined shells (Rutherford); D includes neutrons (Chadwick).",
+        "zh": "玻尔提出电子在原子核周围的特定电子层中（C）。A是没有原子核的汤姆孙模型；B有原子核但没有明确电子层，是卢瑟福模型；D的原子核含有中子，是查德威克模型。"
+      },
+      "imageOptions": true,
+      "diagram": "assets/original-crops/q050.png",
+      "diagramAlt": "Original source answer diagrams for this question",
+      "originalImage": true,
+      "imageWidth": 450,
+      "imageHeight": 651,
+      "cropBox": [
+        76,
+        88,
+        526,
+        739
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0075",
+      "topic": "model",
+      "topicName": "Development of atomic models",
+      "stem": "Which statement describes Dalton's atomic model?",
+      "options": [
+        "Atoms cannot be divided into simpler particles",
+        "Neutrons contribute almost half of the mass of an atom",
+        "Almost the whole mass of an atom is concentrated in the nucleus",
+        "Negatively charged particles are called electrons"
+      ],
+      "correct": 0,
+      "source": "Kedah 2022 P1 Q1",
+      "sourcePage": 54,
+      "explanation": {
+        "en": "Dalton proposed indivisible atoms. Chadwick introduced neutrons; Rutherford proposed the small, dense nucleus; Thomson discovered electrons.",
+        "zh": "道尔顿提出原子不可再分。查德威克发现中子；卢瑟福提出小而密集的原子核；汤姆孙发现电子。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0109",
+      "topic": "model",
+      "topicName": "Development of atomic models",
+      "stem": "The diagram shows a model of an atom.",
+      "options": [
+        "Niels Bohr",
+        "John Dalton",
+        "James Chadwick",
+        "Ernest Rutherford"
+      ],
+      "correct": 3,
+      "source": "Johor 2021 P1 Q1",
+      "sourcePage": 78,
+      "explanation": {
+        "en": "Rutherford proposed a small positive nucleus with electrons around it, but without specified shells. Bohr added defined electron shells; Dalton proposed solid indivisible atoms; Chadwick discovered neutrons in the nucleus.",
+        "zh": "卢瑟福提出小而带正电的原子核，电子在核外运动，但未指定电子层。玻尔提出确定的电子层；道尔顿认为原子是不可再分的实心球；查德威克发现中子。"
+      },
+      "prompt": "Which scientist introduced this model?",
+      "diagram": "assets/original-crops/q109.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 365,
+      "imageHeight": 397,
+      "cropBox": [
+        317,
+        75,
+        682,
+        472
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0125",
+      "topic": "model",
+      "topicName": "Development of atomic models",
+      "stem": "Who discovered protons?",
+      "options": [
+        "Niels Bohr",
+        "J. J. Thomson",
+        "John Dalton",
+        "Ernest Rutherford"
+      ],
+      "correct": 3,
+      "source": "Kedah (Set 1) 2021 P1 Q1",
+      "sourcePage": 91,
+      "explanation": {
+        "en": "Rutherford is credited with identifying the proton. Bohr developed the shell model, Thomson discovered electrons, and Dalton proposed an early atomic theory.",
+        "zh": "卢瑟福发现质子。玻尔提出电子层模型；汤姆孙发现电子；道尔顿提出早期原子理论。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0139",
+      "topic": "model",
+      "topicName": "Development of atomic models",
+      "stem": "Diagram 2 shows an atomic structure model.",
+      "options": [
+        "Niels Bohr",
+        "John Dalton",
+        "J. J. Thomson"
+      ],
+      "correct": 0,
+      "source": "Pahang Kuantan 2021 P1 Q4",
+      "sourcePage": 103,
+      "explanation": {
+        "en": "Bohr proposed electrons in specific energy levels (shells) around the nucleus. Dalton described indivisible atoms; Thomson proposed electrons embedded in a positive sphere.",
+        "zh": "玻尔提出电子在原子核周围特定能级（电子层）中活动。道尔顿认为原子不可分割；汤姆孙提出电子嵌在正电球体中的模型。"
+      },
+      "prompt": "Who proposed this model?",
+      "diagram": "assets/original-crops/q139.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 569,
+      "imageHeight": 350,
+      "cropBox": [
+        274,
+        99,
+        843,
+        449
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0205",
+      "topic": "model",
+      "topicName": "Development of atomic models",
+      "stem": "Diagram 4 shows a model of the atom proposed by a scientist.",
+      "options": [
+        "J. J. Thomson",
+        "James Chadwick",
+        "Ernest Rutherford",
+        "Niels Bohr"
+      ],
+      "correct": 1,
+      "source": "Pulau Pinang MPSM 2020 P1 Q6",
+      "sourcePage": 151,
+      "explanation": {
+        "en": "Chadwick added neutrons to the nuclear model. Thomson's model lacked a nucleus, Rutherford's early nuclear model did not include neutrons, and Bohr introduced electron shells before the neutron's discovery.",
+        "zh": "查德威克将中子纳入核模型。汤姆孙的模型没有原子核；卢瑟福早期核模型没有中子；玻尔提出电子层时中子尚未被发现。"
+      },
+      "prompt": "Name the scientist who proposed this model.",
+      "diagram": "assets/original-crops/q205.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 308,
+      "imageHeight": 409,
+      "cropBox": [
+        322,
+        131,
+        630,
+        540
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0015",
+      "topic": "numbers",
+      "topicName": "Proton number, nucleon number and atomic symbols",
+      "stem": "Table 2 shows the proton number and neutron count of atom A.",
+      "options": [
+        "¹⁷₃₅A",
+        "¹⁸₃₅A",
+        "³⁵₁₇A",
+        "³⁵₁₈A"
+      ],
+      "correct": 2,
+      "source": "Johor (Muar) 2023 P1 Q29",
+      "sourcePage": 11,
+      "explanation": {
+        "en": "Nucleon number = 17 + 18 = 35 (superscript). Proton number = 17 (subscript). The neutron count is not the proton number.",
+        "zh": "核子数 = 17 + 18 = 35（左上标），质子数 = 17（左下标）。不能将中子数当作质子数。"
+      },
+      "prompt": "Which is the correct standard representation of atom A?",
+      "diagram": "assets/original-crops/q015.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 576,
+      "imageHeight": 205,
+      "cropBox": [
+        220,
+        91,
+        796,
+        296
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0019",
+      "topic": "numbers",
+      "topicName": "Proton number, nucleon number and atomic symbols",
+      "stem": "Atom Z contains 13 protons, 14 neutrons and 13 electrons. What is the nucleon number of atom Z?",
+      "options": [
+        "14",
+        "26",
+        "27",
+        "40"
+      ],
+      "correct": 2,
+      "source": "Johor Kota Tinggi (Set 2) 2023 P1 Q14",
+      "sourcePage": 13,
+      "explanation": {
+        "en": "Nucleon number = protons + neutrons = 13 + 14 = 27. Electrons are excluded; 14 is only the neutron count.",
+        "zh": "核子数 = 质子数 + 中子数 = 13 + 14 = 27。不包括电子；14 只是中子数。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0020",
+      "topic": "numbers",
+      "topicName": "Proton number, nucleon number and atomic symbols",
+      "stem": "Diagram 1 shows the standard representation of a beryllium atom.",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "9"
+      ],
+      "correct": 2,
+      "source": "Selangor 2023 P1 Q8",
+      "sourcePage": 13,
+      "explanation": {
+        "en": "The lower number (4) is the proton number. 9 is the nucleon number; the neutron count is 9 − 4 = 5.",
+        "zh": "左下数字 4 是质子数，9 为核子数；中子数为 9 − 4 = 5。"
+      },
+      "prompt": "What is the number of protons in the beryllium atom?",
+      "diagram": "assets/original-crops/q020.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 185,
+      "imageHeight": 183,
+      "cropBox": [
+        419,
+        95,
+        604,
+        278
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0039",
+      "topic": "numbers",
+      "topicName": "Proton number, nucleon number and atomic symbols",
+      "stem": "Diagram 2 shows the electron arrangement of atom Y.",
+      "options": [
+        "²⁴₁₂Y",
+        "¹²₂₄Y",
+        "¹²₆Y",
+        "¹²₁₂Y"
+      ],
+      "correct": 0,
+      "source": "Pahang 2023 P1 Q16",
+      "sourcePage": 29,
+      "explanation": {
+        "en": "A neutral atom with 12 electrons has 12 protons. Nucleon number = 12 + 12 = 24, so the upper/lower numbers are 24/12.",
+        "zh": "中性原子含 12 个电子，因此有 12 个质子。核子数 = 12 + 12 = 24，左上/下标为 24/12。"
+      },
+      "prompt": "Atom Y has 12 neutrons. What is its standard representation?",
+      "diagram": "assets/original-crops/q039.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 214,
+      "imageHeight": 271,
+      "cropBox": [
+        317,
+        74,
+        531,
+        345
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0045",
+      "topic": "numbers",
+      "topicName": "Proton number, nucleon number and atomic symbols",
+      "stem": "Diagram 8 shows the electron arrangement of atom X with a relative atomic mass of 17.",
+      "options": [
+        "6",
+        "8",
+        "9",
+        "17"
+      ],
+      "correct": 2,
+      "source": "MRSM 2023 P1 Q16",
+      "sourcePage": 34,
+      "explanation": {
+        "en": "2 + 6 = 8 electrons, hence 8 protons. For the atom described, neutrons = 17 − 8 = 9. 6 is the valence count, 8 the proton count and 17 the nucleon count.",
+        "zh": "2 + 6 = 8 个电子，即 8 个质子。本题将 17 作为核子数，中子数 = 17 − 8 = 9。6 是价电子数，8 是质子数，17 是核子数。"
+      },
+      "prompt": "How many neutrons are in the nucleus of atom X?",
+      "diagram": "assets/original-crops/q045.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 214,
+      "imageHeight": 276,
+      "cropBox": [
+        358,
+        146,
+        572,
+        422
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0052",
+      "topic": "numbers",
+      "topicName": "Proton number, nucleon number and atomic symbols",
+      "stem": "Diagram 11 shows the electron arrangement of atom W.",
+      "options": [
+        "¹¹₂₃W",
+        "¹²₂₃W",
+        "²³₁₂W",
+        "²³₁₁W"
+      ],
+      "correct": 3,
+      "source": "Putrajaya 2023 P1 Q31",
+      "sourcePage": 38,
+      "explanation": {
+        "en": "Proton number = 11; nucleon number = 11 + 12 = 23. Put 23 above 11 to the left of W. Other answers reverse or substitute these values.",
+        "zh": "质子数为 11，核子数 = 11 + 12 = 23。W 左上标 23、左下标 11。其他选项颠倒或混淆数字。"
+      },
+      "prompt": "What is the standard representation of atom W?",
+      "diagram": "assets/original-crops/q052.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 378,
+      "imageHeight": 271,
+      "cropBox": [
+        274,
+        91,
+        652,
+        362
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0055",
+      "topic": "numbers",
+      "topicName": "Proton number, nucleon number and atomic symbols",
+      "stem": "A calcium atom has 20 protons and nucleon number 40. A Ca²⁺ ion forms when the atom donates 2 electrons. How many neutrons are in the ion?",
+      "options": [
+        "20",
+        "22",
+        "18",
+        "40"
+      ],
+      "correct": 0,
+      "source": "Selangor Set 1 2022 P1 Q8",
+      "sourcePage": 40,
+      "explanation": {
+        "en": "Neutrons = 40 − 20 = 20. Ion formation changes only electron count, not the nucleus. 18 is the electron count of Ca²⁺.",
+        "zh": "中子数 = 40 − 20 = 20。形成离子只改变电子数，不改变原子核。18 是 Ca²⁺ 的电子数。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0057",
+      "topic": "numbers",
+      "topicName": "Proton number, nucleon number and atomic symbols",
+      "stem": "A silver atom has 47 protons and nucleon number 108. It loses one electron to form Ag⁺. How many neutrons are in Ag⁺?",
+      "options": [
+        "59",
+        "60",
+        "61",
+        "62"
+      ],
+      "correct": 2,
+      "source": "Selangor Set 2 2022 P1 Q8",
+      "sourcePage": 41,
+      "explanation": {
+        "en": "Neutrons = 108 − 47 = 61. Loss of an electron has no effect on the number of neutrons. Other choices come from arithmetic errors.",
+        "zh": "中子数 = 108 − 47 = 61。失去电子不会改变中子数。其余选项计算错误。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0067",
+      "topic": "numbers",
+      "topicName": "Proton number, nucleon number and atomic symbols",
+      "stem": "The diagram shows the atomic structure of W.",
+      "options": [
+        "¹²₁₂W",
+        "¹²₂₄W",
+        "²⁴₁₂W"
+      ],
+      "correct": 2,
+      "source": "Kelantan 2022 P1 Q2",
+      "sourcePage": 48,
+      "explanation": {
+        "en": "W has 12 protons and 12 neutrons, so its nucleon number is 24 and proton number is 12. A uses 12 as the nucleon number; B reverses the two.",
+        "zh": "W有12个质子与12个中子，因此核子数为24，质子数为12。A把核子数写成12，B颠倒了两个数值。"
+      },
+      "prompt": "Which of the following is the standard representation of atom W?",
+      "diagram": "assets/original-crops/q067.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 271,
+      "imageHeight": 324,
+      "cropBox": [
+        417,
+        107,
+        688,
+        431
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0100",
+      "topic": "numbers",
+      "topicName": "Proton number, nucleon number and atomic symbols",
+      "stem": "The diagram shows the atomic symbol of element X.",
+      "options": [
+        "39; 2.8.8.1",
+        "20; 2.8.8.1",
+        "20; 2.8.8.2",
+        "19; 2.8.8.2"
+      ],
+      "correct": 1,
+      "source": "MRSM 2022 P1 Q15",
+      "sourcePage": 72,
+      "explanation": {
+        "en": "The proton number is 19, so a neutral atom has 19 electrons (2.8.8.1). Neutrons = 39−19=20. A mistakes nucleon number for neutrons; C and D show 20 electrons, and D also has the wrong neutron count.",
+        "zh": "质子数为19，中性原子有19个电子（2.8.8.1）。中子数=39−19=20。A把核子数误作中子数；C、D均有20个电子，D的中子数也错误。"
+      },
+      "prompt": "Which row is correct about the atom of element X? (Neutrons; electron arrangement)",
+      "diagram": "assets/original-crops/q100.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 185,
+      "imageHeight": 208,
+      "cropBox": [
+        371,
+        90,
+        556,
+        298
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0104",
+      "topic": "numbers",
+      "topicName": "Proton number, nucleon number and atomic symbols",
+      "stem": "M and N are two different elements. Which statement about their atoms is correct?",
+      "options": [
+        "The atoms have the same number of electrons",
+        "The atoms have different numbers of protons",
+        "The number of neutrons in atoms M and N changes during ion formation",
+        "The nucleon number of each atom is the sum of protons and electrons in its nucleus"
+      ],
+      "correct": 1,
+      "source": "SBP 2022 P1 Q16",
+      "sourcePage": 75,
+      "explanation": {
+        "en": "Different elements have different proton numbers. Neutral atoms of different elements therefore have different electron counts. Ion formation changes electrons, not neutrons. Nucleon number is protons plus neutrons, not electrons.",
+        "zh": "不同元素的质子数不同，因此中性原子的电子数也不同。形成离子时改变的是电子数，不是中子数。核子数等于质子数加中子数，而非电子数。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0119",
+      "topic": "numbers",
+      "topicName": "Proton number, nucleon number and atomic symbols",
+      "stem": "Diagram 1 shows the atomic symbol of element X.",
+      "options": [
+        "Proton number",
+        "Nucleon number",
+        "Number of neutrons",
+        "Number of electrons"
+      ],
+      "correct": 1,
+      "source": "Terengganu 2021 P1 Q2",
+      "sourcePage": 86,
+      "explanation": {
+        "en": "The superscript is the nucleon number (protons + neutrons). The lower number 9 is the proton number; neutrons = 10 and neutral electrons = 9.",
+        "zh": "左上标是核子数（质子加中子）。左下标 9 是质子数；中子为 10，中性电子数为 9。"
+      },
+      "prompt": "What does the number 19 represent?",
+      "diagram": "assets/original-crops/q119.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 278,
+      "imageHeight": 213,
+      "cropBox": [
+        370,
+        122,
+        648,
+        335
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0131",
+      "topic": "numbers",
+      "topicName": "Proton number, nucleon number and atomic symbols",
+      "stem": "Element S has 4 neutrons and 3 protons. Which is its standard representation?",
+      "options": [
+        "⁷₃S",
+        "⁴₃S",
+        "⁷₄S",
+        "⁷₂S"
+      ],
+      "correct": 0,
+      "source": "Kedah (Set 2) 2021 P1 Q21",
+      "sourcePage": 96,
+      "explanation": {
+        "en": "The proton number is 3 and the nucleon number is 3 + 4 = 7. A is correct. B uses the neutron number as the nucleon number; C and D have incorrect proton numbers.",
+        "zh": "质子数为3，核子数为3+4=7，A正确。B把中子数误作核子数，C和D的质子数错误。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0155",
+      "topic": "numbers",
+      "topicName": "Proton number, nucleon number and atomic symbols",
+      "stem": "Diagram 4 shows the symbols of atoms X and Y.",
+      "options": [
+        "17; 11",
+        "18; 12",
+        "35; 23",
+        "17; 12"
+      ],
+      "correct": 1,
+      "source": "Sabah SMK Kuhara 2021 P1 Q19",
+      "sourcePage": 115,
+      "explanation": {
+        "en": "X has 35 − 17 = 18 neutrons; Y has 23 − 11 = 12. The lower numbers count protons, not neutrons. The upper numbers count all nucleons.",
+        "zh": " X 中子数 = 35 − 17 = 18；Y 为 23 − 11 = 12。左下标是质子数，左上标是核子数。"
+      },
+      "prompt": "State the numbers of neutrons in X and Y. (X; Y)",
+      "diagram": "assets/original-crops/q155.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 243,
+      "imageHeight": 93,
+      "cropBox": [
+        436,
+        91,
+        679,
+        184
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0203",
+      "topic": "numbers",
+      "topicName": "Proton number, nucleon number and atomic symbols",
+      "stem": "Element W has 12 neutrons and 12 protons. Which symbol represents W?",
+      "options": [
+        "₁₂W",
+        "²⁴W",
+        "²⁴₁₂W",
+        "¹²₂₄W"
+      ],
+      "correct": 2,
+      "source": "Pahang 2020 P1 Q24",
+      "sourcePage": 149,
+      "explanation": {
+        "en": "The nucleon number is 12 + 12 = 24 and the proton number is 12. A omits the nucleon number; B omits the proton number; D reverses the two.",
+        "zh": "核子数为12+12=24，质子数为12。A缺少核子数，B缺少质子数，D将两者颠倒。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0227",
+      "topic": "numbers",
+      "topicName": "Proton number, nucleon number and atomic symbols",
+      "stem": "Bromine-80 has 45 neutrons. Which standard representation is correct?",
+      "options": [
+        "³⁵₈₀Br",
+        "⁸⁰₄₅Br",
+        "⁸⁰₃₅Br",
+        "⁴⁵₈₀Br"
+      ],
+      "correct": 2,
+      "source": "Johor 2019 P1 Q23",
+      "sourcePage": 165,
+      "explanation": {
+        "en": "Proton number = 80 − 45 = 35, nucleon number = 80. A reverses the values, B uses the neutron number as proton number, and D uses the neutron number as nucleon number.",
+        "zh": "质子数为80−45=35，核子数为80。A颠倒两个数，B把中子数当质子数，D把中子数当核子数。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0005",
+      "topic": "electrons",
+      "topicName": "Electron arrangement and valence electrons",
+      "stem": "The diagram shows the standard representation of a sodium atom.",
+      "options": [
+        "1",
+        "2",
+        "11",
+        "12"
+      ],
+      "correct": 0,
+      "source": "Johor (Skudai) 2023 P1 Q4",
+      "sourcePage": 4,
+      "explanation": {
+        "en": "Neutral sodium has 11 electrons arranged 2.8.1. Only the outermost electron is a valence electron. 11 is the total electron count and 12 is the neutron count.",
+        "zh": "中性钠有 11 个电子，排布为 2.8.1。最外层只有一个价电子。11 是电子总数，12 是中子数。"
+      },
+      "prompt": "What is the number of valence electrons in the atom?",
+      "diagram": "assets/original-crops/q005.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 209,
+      "imageHeight": 196,
+      "cropBox": [
+        404,
+        99,
+        613,
+        295
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0036",
+      "topic": "electrons",
+      "topicName": "Electron arrangement and valence electrons",
+      "stem": "The diagram shows the standard representation of atom Z.",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "correct": 2,
+      "source": "Negeri Sembilan 2023 P1 Q21",
+      "sourcePage": 26,
+      "explanation": {
+        "en": "Z has proton number 6, so a neutral atom has 6 electrons arranged 2.4. The outer shell contains 4; 2 is the inner shell, 3 is incorrect, and 6 is the total electron count.",
+        "zh": "Z的质子数为6，中性原子有6个电子，电子排布为2.4。最外层有4个电子；2是内层电子数，3不正确，6是总电子数。"
+      },
+      "prompt": "What is the number of valence electrons in atom Z?",
+      "diagram": "assets/original-crops/q036.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 183,
+      "imageHeight": 233,
+      "cropBox": [
+        545,
+        97,
+        728,
+        330
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0053",
+      "topic": "electrons",
+      "topicName": "Electron arrangement and valence electrons",
+      "stem": "The diagram shows the electron arrangement of an atom of element P.",
+      "options": [
+        "7",
+        "6",
+        "5",
+        "4"
+      ],
+      "correct": 2,
+      "source": "Johor Tangkak 2022 P1 Q2",
+      "sourcePage": 39,
+      "explanation": {
+        "en": "The arrangement is 2.5: two inner-shell electrons and five outer-shell electrons. Thus 5 is the valence count; 7 is the total number, while 6 and 4 do not match the outer shell.",
+        "zh": "电子排布是2.5：内层有2个，外层有5个。因此价电子数为5，7是总电子数，6和4与最外层电子数不符。"
+      },
+      "prompt": "What is the number of valence electrons in atom P?",
+      "diagram": "assets/original-crops/q053.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 196,
+      "imageHeight": 238,
+      "cropBox": [
+        393,
+        93,
+        589,
+        331
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0091",
+      "topic": "electrons",
+      "topicName": "Electron arrangement and valence electrons",
+      "stem": "The diagram shows the electron arrangement of an atom of element Q.",
+      "options": [
+        "17",
+        "15",
+        "10",
+        "7"
+      ],
+      "correct": 3,
+      "source": "Pulau Pinang (Set 1) 2022 P1 Q3",
+      "sourcePage": 66,
+      "explanation": {
+        "en": "Q has electron arrangement 2.8.7. The outer shell contains 7; 17 is the total, while 15 and 10 are not the outer-shell count.",
+        "zh": "Q的电子排布为2.8.7，最外层有7个电子。17是总电子数，15和10都不是最外层电子数。"
+      },
+      "prompt": "What is the number of valence electrons in atom Q?",
+      "diagram": "assets/original-crops/q091.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 157,
+      "imageHeight": 194,
+      "cropBox": [
+        490,
+        111,
+        647,
+        305
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0095",
+      "topic": "electrons",
+      "topicName": "Electron arrangement and valence electrons",
+      "stem": "Diagram 3 shows the standard representation of a beryllium atom.",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "9"
+      ],
+      "correct": 0,
+      "source": "Pulau Pinang (Set 2) 2022 P1 Q5",
+      "sourcePage": 68,
+      "explanation": {
+        "en": "Be has 4 electrons arranged 2.2, giving 2 valence electrons. 4 is the total number of electrons, 9 the nucleon number and the outer shell is not 3.",
+        "zh": "铍有 4 个电子，排布 2.2，所以价电子为 2。4 是总电子数，9 是核子数，外层并非 3 个电子。"
+      },
+      "prompt": "What is the number of valence electrons of the beryllium atom?",
+      "diagram": "assets/original-crops/q095.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 238,
+      "imageHeight": 143,
+      "cropBox": [
+        426,
+        76,
+        664,
+        219
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0113",
+      "topic": "electrons",
+      "topicName": "Electron arrangement and valence electrons",
+      "stem": "The diagram shows the standard representation of a beryllium atom.",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "9"
+      ],
+      "correct": 0,
+      "source": "Selangor (Set 1) 2021 P1 Q8",
+      "sourcePage": 81,
+      "explanation": {
+        "en": "Beryllium has proton number 4; its four electrons are arranged 2.2. Therefore it has two valence electrons; 4 is the total and 9 is the nucleon number.",
+        "zh": "铍的质子数为4，共4个电子，排布为2.2。因此有2个价电子；4是总电子数，9是核子数。"
+      },
+      "prompt": "What is the number of valence electrons in the beryllium atom?",
+      "diagram": "assets/original-crops/q113.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 225,
+      "imageHeight": 181,
+      "cropBox": [
+        433,
+        99,
+        658,
+        280
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0126",
+      "topic": "electrons",
+      "topicName": "Electron arrangement and valence electrons",
+      "stem": "The diagram shows the standard representation of a sodium atom.",
+      "options": [
+        "1",
+        "2",
+        "11",
+        "12"
+      ],
+      "correct": 0,
+      "source": "Kedah (Set 1) 2021 P1 Q8",
+      "sourcePage": 92,
+      "explanation": {
+        "en": "Sodium has 11 electrons with arrangement 2.8.1, so one valence electron. The total is 11; 12 is the number of neutrons, and 2 is the innermost shell count.",
+        "zh": "钠有11个电子，电子排布为2.8.1，所以有1个价电子。11是总电子数，12是中子数，2是最内层电子数。"
+      },
+      "prompt": "What is the number of valence electrons in this atom?",
+      "diagram": "assets/original-crops/q126.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 240,
+      "imageHeight": 211,
+      "cropBox": [
+        242,
+        75,
+        482,
+        286
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0225",
+      "topic": "electrons",
+      "topicName": "Electron arrangement and valence electrons",
+      "stem": "Atom Y has 8 protons and 10 neutrons. What is its electron arrangement?",
+      "options": [
+        "2.8.8",
+        "2.8.6",
+        "2.8",
+        "2.6"
+      ],
+      "correct": 3,
+      "source": "Johor 2019 P1 Q1",
+      "sourcePage": 165,
+      "explanation": {
+        "en": "A neutral atom has 8 electrons, arranged 2 in the first shell and 6 in the second. A, B and C contain 18, 16 and 10 electrons respectively.",
+        "zh": "中性原子有 8 个电子，第一层 2 个，第二层 6 个。A、B、C 分别有 18、16、10 个电子。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0049",
+      "topic": "ions",
+      "topicName": "Formation of ions and particle counts",
+      "stem": "Ion X²⁻ has electron arrangement 2.8.8 and atom X has 16 neutrons. What is the nucleon number of atom X?",
+      "options": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "correct": 1,
+      "source": "SBP 2023 P1 Q31",
+      "sourcePage": 36,
+      "explanation": {
+        "en": "X²⁻ has 18 electrons; neutral X has 16 electrons and thus 16 protons. With 16 neutrons, its nucleon number is 32. The ion charge affects electrons only.",
+        "zh": " X²⁻ 有 18 个电子，中性 X 有 16 个电子，即 16 个质子。加 16 个中子得核子数 32。电荷只改变电子数。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0061",
+      "topic": "ions",
+      "topicName": "Formation of ions and particle counts",
+      "stem": "The diagram shows the electron arrangement of ion Y.",
+      "options": [
+        "1",
+        "2",
+        "6",
+        "7"
+      ],
+      "correct": 1,
+      "source": "Selangor Set 3 2022 P1 Q35",
+      "sourcePage": 44,
+      "explanation": {
+        "en": "Y²⁺ has 10 electrons and has lost two from neutral Y. Neutral Y has 12 electrons, arrangement 2.8.2, and two valence electrons. The other values do not match this arrangement.",
+        "zh": "Y²⁺有10个电子，是中性Y失去2个电子形成的。中性Y有12个电子，排布为2.8.2，价电子为2；其余数值均不符合。"
+      },
+      "prompt": "What is the number of valence electrons in atom Y?",
+      "diagram": "assets/original-crops/q061.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 350,
+      "imageHeight": 339,
+      "cropBox": [
+        430,
+        108,
+        780,
+        447
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0064",
+      "topic": "ions",
+      "topicName": "Formation of ions and particle counts",
+      "stem": "Which is correct about a potassium ion compared with a potassium atom?",
+      "options": [
+        "More neutrons",
+        "Fewer electrons",
+        "Larger proton number",
+        "Smaller nucleon number"
+      ],
+      "correct": 1,
+      "source": "Terengganu 2022 P1 Q6",
+      "sourcePage": 46,
+      "explanation": {
+        "en": "K⁺ forms by losing one electron. Its proton and neutron numbers do not change, nor does its nucleon number.",
+        "zh": " K⁺ 由钾原子失去一个电子形成。质子数、中子数及核子数均不变。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0070",
+      "topic": "ions",
+      "topicName": "Formation of ions and particle counts",
+      "stem": "The diagram shows the electron arrangement of ion X.",
+      "options": [
+        "I and II",
+        "I and III",
+        "II and IV",
+        "III and IV"
+      ],
+      "correct": 1,
+      "source": "Kelantan 2022 P1 Q8",
+      "sourcePage": 51,
+      "explanation": {
+        "en": "X²⁺ has 10 electrons, so neutral X has 12 protons and 12 electrons (2.8.2). I and III are true. II and IV describe the ion rather than the atom.",
+        "zh": "X²⁺有10个电子，所以中性X有12个质子和12个电子，电子排布为2.8.2。I和III正确；II和IV是离子的情况，而非原子。"
+      },
+      "prompt": "Which statements about atom X are correct?\nI. X has 12 protons.\nII. X has 10 electrons.\nIII. X has 2 valence electrons.\nIV. X has 8 valence electrons.",
+      "diagram": "assets/original-crops/q070.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 309,
+      "imageHeight": 308,
+      "cropBox": [
+        355,
+        96,
+        664,
+        404
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0077",
+      "topic": "ions",
+      "topicName": "Formation of ions and particle counts",
+      "stem": "Ion W²⁺ has an electron arrangement of 2.8 and nucleon number 24. How many neutrons are in atom W?",
+      "options": [
+        "36",
+        "24",
+        "12",
+        "2"
+      ],
+      "correct": 2,
+      "source": "Kedah 2022 P1 Q21",
+      "sourcePage": 56,
+      "explanation": {
+        "en": "W²⁺ has 10 electrons; the neutral atom has 12 electrons and 12 protons. Neutrons = 24 − 12 = 12.",
+        "zh": " W²⁺ 有 10 个电子，中性原子有 12 个电子及 12 个质子。中子数 = 24 − 12 = 12。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0085",
+      "topic": "ions",
+      "topicName": "Formation of ions and particle counts",
+      "stem": "The diagram shows the standard representation of sodium-23.",
+      "options": [
+        "11; 12; 11",
+        "11; 12; 10",
+        "10; 13; 11",
+        "12; 11; 10"
+      ],
+      "correct": 1,
+      "source": "Pahang (Jerantut) 2022 P1 Q3",
+      "sourcePage": 61,
+      "explanation": {
+        "en": "Na has 11 protons and 23−11=12 neutrons. Na⁺ has lost one electron, leaving 10. A is neutral Na; C and D have incorrect proton and neutron counts.",
+        "zh": "钠有11个质子和23−11=12个中子。Na⁺失去一个电子后有10个电子。A是中性钠原子；C和D的质子与中子数错误。"
+      },
+      "prompt": "Which row is correct for the Na⁺ ion? (Protons; neutrons; electrons)",
+      "diagram": "assets/original-crops/q085.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 237,
+      "imageHeight": 145,
+      "cropBox": [
+        363,
+        78,
+        600,
+        223
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0090",
+      "topic": "ions",
+      "topicName": "Formation of ions and particle counts",
+      "stem": "The diagram shows the electron arrangement of Y⁻.",
+      "options": [
+        "I and II",
+        "III and IV",
+        "I, II and III",
+        "II, III and IV"
+      ],
+      "correct": 1,
+      "source": "Pahang (MPSM) 2022 P1 Q30",
+      "sourcePage": 65,
+      "explanation": {
+        "en": "Y⁻ is an anion and has 2.8 electrons, so I and II are false. It is formed when Y gains one electron and can bond ionically with Na⁺; III and IV are true.",
+        "zh": "Y⁻是阴离子，电子排布为2.8，因此I、II错误。Y得到一个电子形成Y⁻，可与Na⁺形成离子化合物，所以III、IV正确。"
+      },
+      "prompt": "Which statements are true about Y⁻?\nI. Y⁻ is a cation.\nII. The electron arrangement of Y⁻ is 2.7.\nIII. Atom Y receives one electron to form Y⁻.\nIV. Y⁻ can form an ionic compound with sodium ions.",
+      "diagram": "assets/original-crops/q090.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 325,
+      "imageHeight": 224,
+      "cropBox": [
+        341,
+        96,
+        666,
+        320
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0106",
+      "topic": "ions",
+      "topicName": "Formation of ions and particle counts",
+      "stem": "The diagram shows the electron arrangement of an ionic compound.",
+      "options": [
+        "2.2",
+        "2.7",
+        "2.8",
+        "2.8.2"
+      ],
+      "correct": 3,
+      "source": "Putrajaya 2022 P1 Q3",
+      "sourcePage": 76,
+      "explanation": {
+        "en": "X²⁺ has the arrangement 2.8, so neutral X has two more electrons: 2.8.2. C describes the ion; A and B have too few electrons.",
+        "zh": "X²⁺的电子排布为2.8，所以中性X多两个电子，即2.8.2。C描述的是离子；A和B的电子数太少。"
+      },
+      "prompt": "What is the electron configuration of neutral atom X?",
+      "diagram": "assets/original-crops/q106.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 384,
+      "imageHeight": 216,
+      "cropBox": [
+        290,
+        89,
+        674,
+        305
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0108",
+      "topic": "ions",
+      "topicName": "Formation of ions and particle counts",
+      "stem": "Which is correct about a magnesium ion compared to a magnesium atom?",
+      "options": [
+        "More neutrons",
+        "Fewer electrons",
+        "Greater proton number",
+        "Smaller nucleon number"
+      ],
+      "correct": 1,
+      "source": "Putrajaya 2022 P1 Q5",
+      "sourcePage": 77,
+      "explanation": {
+        "en": "Mg²⁺ forms when magnesium loses two electrons. The proton, neutron and nucleon numbers remain unchanged.",
+        "zh": "镁原子失去两个电子形成 Mg²⁺。质子数、中子数及核子数保持不变。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0117",
+      "topic": "ions",
+      "topicName": "Formation of ions and particle counts",
+      "stem": "The diagram shows the electron arrangement of a compound.",
+      "options": [
+        "3; 8",
+        "3; 12",
+        "3; 6",
+        "2; 6"
+      ],
+      "correct": 0,
+      "source": "Selangor (Set 2) 2021 P1 Q35",
+      "sourcePage": 85,
+      "explanation": {
+        "en": "X⁺ has two electrons, so neutral X has 3 protons. O²⁻ has ten electrons, so neutral oxygen has 8 protons. Other rows miscount one or both neutral atoms.",
+        "zh": "X⁺有2个电子，因此中性X有3个质子。O²⁻有10个电子，因此中性氧有8个质子。其余组合至少有一个原子的质子数错误。"
+      },
+      "prompt": "What are the proton numbers of atoms X and O? (X; O)",
+      "diagram": "assets/original-crops/q117.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 557,
+      "imageHeight": 225,
+      "cropBox": [
+        234,
+        95,
+        791,
+        320
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0178",
+      "topic": "ions",
+      "topicName": "Formation of ions and particle counts",
+      "stem": "Element M forms ion M²⁺. What is the similarity between atom M and ion M²⁺?",
+      "options": [
+        "Size",
+        "Electron structure",
+        "Number of protons",
+        "Chemical properties"
+      ],
+      "correct": 2,
+      "source": "Johor (Set 2) 2020 P1 Q23",
+      "sourcePage": 129,
+      "explanation": {
+        "en": "The number of protons is unchanged by ion formation. Losing two electrons changes electron arrangement, size and chemical behaviour.",
+        "zh": "形成离子时质子数不变。失去两个电子后，电子排布、大小及化学性质均可改变。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0221",
+      "topic": "ions",
+      "topicName": "Formation of ions and particle counts",
+      "stem": "Which atom forms a cation?",
+      "options": [
+        "Chlorine",
+        "Sodium",
+        "Nitrogen",
+        "Oxygen"
+      ],
+      "correct": 1,
+      "source": "MRSM 2020 P1 Q1",
+      "sourcePage": 162,
+      "explanation": {
+        "en": "Sodium is a metal and loses its outer electron to form Na⁺. The non-metal atoms listed typically gain electrons to form anions.",
+        "zh": "钠是金属，失去最外层电子形成 Na⁺。题中其他非金属通常得到电子，形成阴离子。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0230",
+      "topic": "ions",
+      "topicName": "Formation of ions and particle counts",
+      "stem": "Which particles contain 10 electrons? (Proton numbers: Ne = 10, Na = 11, K = 19)\nI. Na\nII. Ne\nIII. Na⁺\nIV. K⁺",
+      "options": [
+        "I and II",
+        "II and III",
+        "III and IV",
+        "I and IV"
+      ],
+      "correct": 1,
+      "source": "Selangor (Set 1) 2019 P1 Q13",
+      "sourcePage": 167,
+      "explanation": {
+        "en": "Ne has 10 electrons and Na⁺ has 11 − 1 = 10. Neutral Na has 11 electrons and K⁺ has 19 − 1 = 18.",
+        "zh": " Ne 有 10 个电子；Na⁺ 有 11 − 1 = 10。中性 Na 有 11 个，K⁺ 有 19 − 1 = 18。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0237",
+      "topic": "ions",
+      "topicName": "Formation of ions and particle counts",
+      "stem": "The proton number of magnesium is 12. What is the electron arrangement of Mg²⁺?",
+      "options": [
+        "2.8",
+        "2.8.2",
+        "2.8.3",
+        "2.8.4"
+      ],
+      "correct": 0,
+      "source": "Kelantan 2019 P1 Q2",
+      "sourcePage": 171,
+      "explanation": {
+        "en": "Mg loses 2 electrons to form Mg²⁺, leaving 10 electrons arranged 2.8. The other arrangements total 12, 13 and 14.",
+        "zh": "镁失去两个电子形成 Mg²⁺，剩下 10 个电子，排布为 2.8。其余选项分别为 12、13、14 个电子。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0260",
+      "topic": "ions",
+      "topicName": "Formation of ions and particle counts",
+      "stem": "What is formed when an atom receives electrons?",
+      "options": [
+        "Anion",
+        "Cation",
+        "Ionic bond",
+        "Covalent bond"
+      ],
+      "correct": 0,
+      "source": "Pulau Pinang 2019 P1 Q4",
+      "sourcePage": 187,
+      "explanation": {
+        "en": "Gaining electrons gives a negative charge and forms an anion. A cation forms by losing electrons. Bonds involve interactions between particles and are not the immediate ion formed.",
+        "zh": "得到电子使原子带负电，形成阴离子。失去电子形成阳离子。离子键或共价键是粒子间的相互作用，不是直接形成的离子。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0006",
+      "topic": "isotopes",
+      "topicName": "Identifying isotopes",
+      "stem": "Which are similarities of isotopes of an element?\nI. Number of neutrons\nII. Number of protons\nIII. Physical properties\nIV. Chemical properties",
+      "options": [
+        "I and III",
+        "I and IV",
+        "II and III",
+        "II and IV"
+      ],
+      "correct": 3,
+      "source": "Johor (Skudai) 2023 P1 Q5",
+      "sourcePage": 5,
+      "explanation": {
+        "en": "Isotopes have the same proton number and, for neutral atoms, identical electron arrangements and similar chemical properties. Different neutrons give different masses and some physical properties.",
+        "zh": "同位素质子数相同，中性原子电子排布相同，化学性质相似。中子数不同导致质量以及部分物理性质不同。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0021",
+      "topic": "isotopes",
+      "topicName": "Identifying isotopes",
+      "stem": "Carbon-12 and carbon-14 are isotopes. Which similarities do both atoms have?\nI. Number of protons\nII. Number of neutrons\nIII. Physical properties\nIV. Chemical properties",
+      "options": [
+        "I and II",
+        "I and IV",
+        "II and III",
+        "III and IV"
+      ],
+      "correct": 1,
+      "source": "Selangor 2023 P1 Q14",
+      "sourcePage": 14,
+      "explanation": {
+        "en": "Both carbon isotopes have six protons and the same electron arrangement, so chemical properties are similar. Carbon-12 has six neutrons and carbon-14 eight; physical properties can differ.",
+        "zh": "两种碳同位素都有 6 个质子，电子排布相同，化学性质相似。碳-12 有 6 个中子，碳-14 有 8 个，部分物理性质不同。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0032",
+      "topic": "isotopes",
+      "topicName": "Identifying isotopes",
+      "stem": "Which is the definition of isotopes?",
+      "options": [
+        "Atoms of the same element with the same number of neutrons but different protons",
+        "Atoms of different elements with the same number of neutrons but different protons",
+        "Atoms of the same element with the same number of protons but different neutrons",
+        "Atoms of different elements with the same number of protons but different neutrons"
+      ],
+      "correct": 2,
+      "source": "Melaka 2023 P1 Q1",
+      "sourcePage": 23,
+      "explanation": {
+        "en": "Isotopes are atoms of one element (same proton number) with differing neutron numbers. Different elements cannot have the same proton number.",
+        "zh": "同位素是同一种元素的原子（质子数相同），但中子数不同。不同元素不可能具有相同质子数。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0099",
+      "topic": "isotopes",
+      "topicName": "Identifying isotopes",
+      "stem": "Protium, deuterium and tritium are isotopes of hydrogen. What is a similarity of the isotopes?",
+      "options": [
+        "Chemical properties",
+        "Physical properties",
+        "Nucleon number",
+        "Relative atomic mass"
+      ],
+      "correct": 0,
+      "source": "MRSM 2022 P1 Q1",
+      "sourcePage": 71,
+      "explanation": {
+        "en": "All have one proton and one electron in neutral atoms, giving similar chemical properties. They have 0, 1 and 2 neutrons respectively, so their masses and some physical properties differ.",
+        "zh": "三种氢同位素均有 1 个质子、中性时有 1 个电子，因此化学性质相似。分别有 0、1、2 个中子，核子数、质量及部分物理性质不同。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0147",
+      "topic": "isotopes",
+      "topicName": "Identifying isotopes",
+      "stem": "Chlorine-35 and chlorine-37 are isotopes of chlorine (proton number 17). Which statement is correct?",
+      "options": [
+        "Chlorine-37 has 17 protons and 20 neutrons",
+        "Chlorine-35 has 17 protons and 18 electrons",
+        "Chlorine-35 has fewer electrons than chlorine-37",
+        "Chlorine-35 has the same number of neutrons as chlorine-37"
+      ],
+      "correct": 0,
+      "source": "MRSM 2021 P1 Q18",
+      "sourcePage": 110,
+      "explanation": {
+        "en": "Cl-37 has 37 − 17 = 20 neutrons; Cl-35 has 18. Both neutral atoms have 17 electrons. Their neutron counts differ.",
+        "zh": " Cl-37 中子数 = 37 − 17 = 20；Cl-35 有 18 个中子。两种中性原子均有 17 个电子，中子数不同。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0261",
+      "topic": "isotopes",
+      "topicName": "Identifying isotopes",
+      "stem": "Which of the following is true about isotopes?",
+      "options": [
+        "Similar physical properties",
+        "Similar chemical properties",
+        "Similar density",
+        "Similar stability"
+      ],
+      "correct": 1,
+      "source": "Pulau Pinang 2019 P1 Q6",
+      "sourcePage": 187,
+      "explanation": {
+        "en": "Isotopes of an element have the same electron arrangement and similar chemical properties. Different nuclear masses can change physical properties and density, and nuclear stability may differ.",
+        "zh": "同位素的电子排布相同、化学性质相似。不同的核质量可能使物理性质和密度不同，核稳定性也可能不同。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0112",
+      "topic": "relative",
+      "topicName": "Relative atomic mass and abundance",
+      "stem": "X consists of isotopes ³⁵₁₇X and ³⁷₁₇X. Their natural abundances are 75% and 25%, respectively. Calculate the relative atomic mass of X.",
+      "options": [
+        "35.0",
+        "35.5",
+        "36.5",
+        "37.0"
+      ],
+      "correct": 1,
+      "source": "Johor 2021 P1 Q31",
+      "sourcePage": 81,
+      "explanation": {
+        "en": "Weighted mean = (35 × 75 + 37 × 25) / 100 = 35.5. The result must be closer to 35 because it is more abundant. The endpoints ignore one isotope.",
+        "zh": "加权平均 = (35 × 75 + 37 × 25) ÷ 100 = 35.5。35 的丰度较高，平均值应较接近 35。两个端点值均忽略另一同位素。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0123",
+      "topic": "relative",
+      "topicName": "Relative atomic mass and abundance",
+      "stem": "Table 1 shows information about isotopes in a sample of rubidium.",
+      "options": [
+        "34.84",
+        "48.60",
+        "85.56",
+        "86.00"
+      ],
+      "correct": 2,
+      "source": "Kelantan 2021 P1 Q15",
+      "sourcePage": 90,
+      "explanation": {
+        "en": "Mass numbers are 37 + 48 = 85 and 37 + 50 = 87. Weighted mean = (85 × 72 + 87 × 28) / 100 = 85.56. Values below 85 are impossible; 86 is an unweighted average.",
+        "zh": "质量数为 37 + 48 = 85 及 37 + 50 = 87。加权平均 = (85 × 72 + 87 × 28) ÷ 100 = 85.56。小于 85 不合理；86 是未加权平均。"
+      },
+      "prompt": "Calculate the relative atomic mass of rubidium in this sample.",
+      "diagram": "assets/original-crops/q123.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 816,
+      "imageHeight": 373,
+      "cropBox": [
+        59,
+        103,
+        875,
+        476
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0168",
+      "topic": "relative",
+      "topicName": "Relative atomic mass and abundance",
+      "stem": "Magnesium has three isotopes: Mg-24, Mg-25 and Mg-26 with abundances 79.0%, 10.0% and 11.0%. Calculate its relative atomic mass.",
+      "options": [
+        "26.00",
+        "25.00",
+        "24.32",
+        "23.42"
+      ],
+      "correct": 2,
+      "source": "SMKA and SABK (Set 2) 2021 P1 Q28",
+      "sourcePage": 124,
+      "explanation": {
+        "en": "(24 × 79 + 25 × 10 + 26 × 11) / 100 = 24.32. The weighted mass is near 24, the most abundant isotope, and cannot be lower than 24.",
+        "zh": "(24 × 79 + 25 × 10 + 26 × 11) ÷ 100 = 24.32。加权平均接近丰度最高的 24，并不可能低于 24。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0009",
+      "topic": "uses",
+      "topicName": "Uses of isotopes",
+      "stem": "Which isotope is used to detect leaks in underground pipes?",
+      "options": [
+        "Carbon-14",
+        "Uranium-235",
+        "Sodium-24",
+        "Iodine-131"
+      ],
+      "correct": 2,
+      "source": "Johor (Pasir Gudang) 2023 P1 Q3",
+      "sourcePage": 7,
+      "explanation": {
+        "en": "Sodium-24 is a tracer for detecting pipe leaks. Carbon-14 is used for dating; uranium-235 is a nuclear fuel; iodine-131 is used in thyroid medicine.",
+        "zh": "钠-24 是检测地下管道漏点的示踪剂。碳-14 用于测年；铀-235 是核燃料；碘-131 用于甲状腺疾病。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0014",
+      "topic": "uses",
+      "topicName": "Uses of isotopes",
+      "stem": "Which is a use of cobalt-60?",
+      "options": [
+        "Estimate the age of fossils",
+        "Investigate metabolism in plants",
+        "Sterilise surgical instruments",
+        "Treat thyroid disease"
+      ],
+      "correct": 2,
+      "source": "Johor (Muar) 2023 P1 Q8",
+      "sourcePage": 10,
+      "explanation": {
+        "en": "Cobalt-60 emits gamma radiation that sterilises surgical instruments. Carbon-14 dates organic remains, phosphorus-32 traces plant uptake, and iodine-131 is associated with thyroid treatment.",
+        "zh": "钴-60 发出伽马射线，可为手术器械消毒。碳-14 用于测年，磷-32 可示踪植物吸收，碘-131 用于甲状腺疾病。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0030",
+      "topic": "uses",
+      "topicName": "Uses of isotopes",
+      "stem": "Isotopes are widely used in medicine. The diagram shows a treatment apparatus.",
+      "options": [
+        "Cobalt-60",
+        "Carbon-14",
+        "Sodium-24",
+        "Phosphorus-32"
+      ],
+      "correct": 0,
+      "source": "Kedah 2023 P1 Q15",
+      "sourcePage": 21,
+      "explanation": {
+        "en": "Cobalt-60 emits gamma radiation used in radiotherapy. Carbon-14 dates organic remains; sodium-24 traces blood flow; phosphorus-32 is used as a tracer and for certain medical treatments, rather than this external gamma beam.",
+        "zh": "钴-60发出伽马射线，可用于放射治疗。碳-14用于测定有机遗骸年代；钠-24用于追踪血液流动；磷-32可作示踪剂或用于某些医疗用途，并非图中的外部伽马射线源。"
+      },
+      "prompt": "Which isotope is used in the diagram?",
+      "diagram": "assets/original-crops/q030.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 526,
+      "imageHeight": 351,
+      "cropBox": [
+        257,
+        118,
+        783,
+        469
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0051",
+      "topic": "uses",
+      "topicName": "Uses of isotopes",
+      "stem": "Which substance is used in radiotherapy equipment to destroy cancer cells?",
+      "options": [
+        "Iodine-131",
+        "Cobalt-60",
+        "Sodium-24",
+        "Carbon-14"
+      ],
+      "correct": 1,
+      "source": "Putrajaya 2023 P1 Q2",
+      "sourcePage": 37,
+      "explanation": {
+        "en": "Cobalt-60 is a gamma radiation source for radiotherapy. Iodine-131 is specifically associated with thyroid disease, sodium-24 with tracers, and carbon-14 with dating.",
+        "zh": "钴-60 是放射治疗中的伽马射线源。碘-131 主要用于甲状腺，钠-24 用作示踪剂，碳-14 用于测年。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0072",
+      "topic": "uses",
+      "topicName": "Uses of isotopes",
+      "stem": "Which is a use of phosphorus-32?",
+      "options": [
+        "Determine the age of fossils",
+        "Treat cancer patients",
+        "Diagnose thyroid problems",
+        "Study the metabolism of plants"
+      ],
+      "correct": 3,
+      "source": "Perak Set 1 2022 P1 Q2",
+      "sourcePage": 52,
+      "explanation": {
+        "en": "Phosphorus-32 traces plant nutrient uptake and metabolism in this syllabus. Carbon-14 dates organic remains, cobalt-60 provides radiotherapy radiation, and iodine-131 is used for thyroid problems.",
+        "zh": "课纲中磷-32 用于示踪植物营养吸收及新陈代谢。碳-14 用于测年，钴-60 用于放射治疗，碘-131 用于甲状腺。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0074",
+      "topic": "uses",
+      "topicName": "Uses of isotopes",
+      "stem": "An isotope is added to fertiliser to study plant metabolism using a Geiger-Müller counter. Which isotope is used?",
+      "options": [
+        "Carbon-14",
+        "Uranium-235",
+        "Phosphorus-32",
+        "Sodium-24"
+      ],
+      "correct": 2,
+      "source": "Perak Set 2 2022 P1 Q2",
+      "sourcePage": 53,
+      "explanation": {
+        "en": "Phosphorus-32 can label phosphate fertiliser to trace its uptake by plants. Carbon-14 is commonly used for dating; uranium-235 is nuclear fuel; sodium-24 is used to trace pipe leaks.",
+        "zh": "磷-32 可作为磷肥示踪剂，检测植物吸收。碳-14 常用于测年，铀-235 是核燃料，钠-24 用于管道漏点检测。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0081",
+      "topic": "uses",
+      "topicName": "Uses of isotopes",
+      "stem": "The diagram shows an application of an isotope.",
+      "options": [
+        "Cobalt-60",
+        "Carbon-14",
+        "Sodium-24",
+        "Phosphorus-32"
+      ],
+      "correct": 2,
+      "source": "Negeri Sembilan 2022 P1 Q4",
+      "sourcePage": 58,
+      "explanation": {
+        "en": "Sodium-24 is a radioactive tracer that can be detected outside an underground pipe to locate leakage. Cobalt-60 is used in radiation treatment or sterilisation; carbon-14 dating; phosphorus-32 tracing fertiliser uptake.",
+        "zh": "钠-24是放射性示踪剂，可从地下管道外探测以定位泄漏。钴-60用于放射治疗或灭菌；碳-14用于测年；磷-32用于追踪肥料吸收。"
+      },
+      "prompt": "Which isotope is used?",
+      "diagram": "assets/original-crops/q081.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 681,
+      "imageHeight": 650,
+      "cropBox": [
+        79,
+        88,
+        760,
+        738
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0092",
+      "topic": "uses",
+      "topicName": "Uses of isotopes",
+      "stem": "Which is a use of carbon-14?",
+      "options": [
+        "Treat cancer patients",
+        "Estimate the age of fossils",
+        "Control plastic thickness",
+        "Detect underground pipe leakage"
+      ],
+      "correct": 1,
+      "source": "Pulau Pinang (Set 1) 2022 P1 Q4",
+      "sourcePage": 66,
+      "explanation": {
+        "en": "Carbon-14 dating estimates the age of once-living materials. The textbook examples for radiotherapy, thickness control and pipe tracing are cobalt-60, beta radiation sources and sodium-24 respectively.",
+        "zh": "碳-14 用于曾经有生命的有机材料测年。课本中放射治疗、厚度控制及管道示踪分别对应钴-60、β 射线源、钠-24。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0097",
+      "topic": "uses",
+      "topicName": "Uses of isotopes",
+      "stem": "Which is a use of iodine-131?",
+      "options": [
+        "Treat thyroid gland cancer",
+        "Generate electricity for satellites",
+        "Detect underground pipe leakage",
+        "Estimate the age of fossils"
+      ],
+      "correct": 0,
+      "source": "Perlis 2022 P1 Q2",
+      "sourcePage": 70,
+      "explanation": {
+        "en": "Iodine accumulates in the thyroid, so iodine-131 can treat certain thyroid diseases. Sodium-24 traces pipe leaks and carbon-14 dates organic remains; satellite power uses other radioisotopes.",
+        "zh": "碘会在甲状腺富集，因此碘-131 可治疗特定甲状腺疾病。钠-24 用于管道示踪，碳-14 用于测年；卫星电源使用其他放射性同位素。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0130",
+      "topic": "uses",
+      "topicName": "Uses of isotopes",
+      "stem": "The table shows several isotopes and their uses.",
+      "options": [
+        "I and II",
+        "I and III",
+        "II and IV",
+        "III and IV"
+      ],
+      "correct": 1,
+      "source": "Kedah (Set 2) 2021 P1 Q8",
+      "sourcePage": 95,
+      "explanation": {
+        "en": "Iodine-131 is used in thyroid diagnosis/treatment (I), and sodium-24 is used for blood-flow tracing (III). Phosphorus-32, not carbon-12, can trace fertiliser uptake; carbon-14, not cobalt-60, estimates the age of suitable organic remains.",
+        "zh": "碘-131用于甲状腺诊断或治疗（I），钠-24用于追踪血液循环（III）。追踪肥料吸收可用磷-32而非碳-12；有机遗骸测年用碳-14而非钴-60。"
+      },
+      "prompt": "Which pairs are correct?",
+      "diagram": "assets/original-crops/q130.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 727,
+      "imageHeight": 539,
+      "cropBox": [
+        88,
+        95,
+        815,
+        634
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0145",
+      "topic": "uses",
+      "topicName": "Uses of isotopes",
+      "stem": "Which element has an isotope used to detect underground pipe leakage?",
+      "options": [
+        "Phosphorus",
+        "Carbon",
+        "Sodium",
+        "Cobalt"
+      ],
+      "correct": 2,
+      "source": "MRSM 2021 P1 Q16",
+      "sourcePage": 108,
+      "explanation": {
+        "en": "Sodium-24 is the standard tracer for underground pipe leaks. Phosphorus-32 traces plants, carbon-14 dates organic matter and cobalt-60 is a gamma source.",
+        "zh": "钠-24 用于地下管道漏点示踪。磷-32 示踪植物，碳-14 测年，钴-60 用作伽马射线源。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0156",
+      "topic": "uses",
+      "topicName": "Uses of isotopes",
+      "stem": "Diagram 5 shows Gamma Knife therapy. The gamma radiation used to destroy cancer cells is generated by an isotope.",
+      "options": [
+        "Iodine-131",
+        "Cobalt-60",
+        "Sodium-24",
+        "Carbon-12"
+      ],
+      "correct": 1,
+      "source": "Sabah SMK Kuhara 2021 P1 Q21",
+      "sourcePage": 115,
+      "explanation": {
+        "en": "Cobalt-60 is the gamma source in traditional Gamma Knife systems. Iodine-131 is thyroid-related; sodium-24 is a tracer; carbon-12 is stable.",
+        "zh": "传统伽马刀使用钴-60 作为伽马射线源。碘-131 与甲状腺相关；钠-24 用于示踪；碳-12 是稳定同位素。"
+      },
+      "prompt": "What is the name of the isotope?",
+      "diagram": "assets/original-crops/q156.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 330,
+      "imageHeight": 319,
+      "cropBox": [
+        328,
+        114,
+        658,
+        433
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0158",
+      "topic": "uses",
+      "topicName": "Uses of isotopes",
+      "stem": "What is the use of carbon-14?",
+      "options": [
+        "Estimate the age of fossils and artefacts",
+        "Radiotherapy for cancer treatment",
+        "Regulate the heartbeat of patients",
+        "Destroy bacteria in food"
+      ],
+      "correct": 0,
+      "source": "Sarawak 2021 P1 Q3",
+      "sourcePage": 117,
+      "explanation": {
+        "en": "Carbon-14 is used for radiocarbon dating of suitable organic materials. Cobalt-60 is a standard radiation source for treatment and irradiation; heart rhythm regulation is not a carbon-14 use.",
+        "zh": "碳-14 用于适合的有机材料放射性碳测年。钴-60 是治疗及照射常用射线源；调节心跳并非碳-14 用途。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0200",
+      "topic": "uses",
+      "topicName": "Uses of isotopes",
+      "stem": "Diagram 2 shows the skeleton of an ancient animal.",
+      "options": [
+        "Iodine-131",
+        "Cobalt-60",
+        "Sodium-24",
+        "Carbon-14"
+      ],
+      "correct": 3,
+      "source": "Pahang 2020 P1 Q7",
+      "sourcePage": 146,
+      "explanation": {
+        "en": "Carbon-14 dating can estimate age of suitable ancient organic remains. Iodine-131 is used for thyroid medicine, cobalt-60 for irradiation, and sodium-24 as a tracer.",
+        "zh": "碳-14 可用于适当的古动物有机遗骸测年。碘-131 用于甲状腺，钴-60 用于照射，钠-24 用作示踪。"
+      },
+      "prompt": "Which isotope is used to determine the age of this animal?",
+      "diagram": "assets/original-crops/q200.png",
+      "diagramAlt": "Original source figure or table for this question",
+      "originalImage": true,
+      "imageWidth": 425,
+      "imageHeight": 309,
+      "cropBox": [
+        268,
+        106,
+        693,
+        415
+      ]
+    },
+    {
+      "id": "CHE-F4-C02-Q0219",
+      "topic": "uses",
+      "topicName": "Uses of isotopes",
+      "stem": "A food technologist intends to destroy bacteria causing bananas to rot using a radioisotope. Which is suitable?",
+      "options": [
+        "Cobalt-60",
+        "Carbon-14",
+        "Sodium-24",
+        "Phosphorus-32"
+      ],
+      "correct": 0,
+      "source": "Perlis 2020 P1 Q1",
+      "sourcePage": 161,
+      "explanation": {
+        "en": "Cobalt-60 gamma radiation can kill microorganisms during controlled food irradiation. Carbon-14 is a dating isotope, sodium-24 a tracer and phosphorus-32 a plant tracer.",
+        "zh": "钴-60 的伽马射线可用于受控食品照射以杀灭微生物。碳-14 用于测年，钠-24 用于示踪，磷-32 用于植物示踪。"
+      }
+    },
+    {
+      "id": "CHE-F4-C02-Q0272",
+      "topic": "uses",
+      "topicName": "Uses of isotopes",
+      "stem": "Which of the following is a use of phosphorus-32?",
+      "options": [
+        "Treatment of cancer",
+        "X-ray for body examination",
+        "Studying the metabolism of plants",
+        "Dating fossils and artefacts"
+      ],
+      "correct": 2,
+      "source": "SBP 2019 P1 Q2",
+      "sourcePage": 195,
+      "explanation": {
+        "en": "Phosphorus-32 is used to trace nutrient uptake and plant metabolism in the syllabus. Cancer radiotherapy is associated with cobalt-60; X-ray imaging uses X-rays; dating organic remains uses carbon-14.",
+        "zh": "课纲中磷-32 用于示踪植物营养吸收和新陈代谢。钴-60 与放射治疗相关；身体检查使用 X 射线；有机遗物测年使用碳-14。"
+      }
+    }
+  ],
+  "revision": "1.1-original-crops"
+}
